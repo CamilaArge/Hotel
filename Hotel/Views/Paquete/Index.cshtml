@@ -1,0 +1,123 @@
+﻿@model IEnumerable<Hotel.Data.Entidades.PaqueteEntidad>
+
+@{
+    ViewData["Title"] = "Paquetes";
+}
+
+<div class="container mt-4">
+
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <div>
+            <h2>Paquetes</h2>
+            <p class="text-muted">Administración de paquetes del hotel.</p>
+        </div>
+
+        <a asp-action="Crear" class="btn btn-success">
+            Nuevo paquete
+        </a>
+    </div>
+
+    @if (TempData["Mensaje"] != null)
+    {
+        <div class="alert alert-success alert-dismissible fade show">
+            @TempData["Mensaje"]
+            <button type="button" class="btn-close"
+                    data-bs-dismiss="alert"></button>
+        </div>
+    }
+
+    <div class="card shadow-sm">
+        <div class="card-body">
+
+            <div class="table-responsive">
+                <table class="table table-hover align-middle">
+
+                    <thead>
+                        <tr>
+                            <th>Nombre</th>
+                            <th>Descripción</th>
+                            <th>Precio</th>
+                            <th>Vigencia</th>
+                            <th>Estado</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        @if (Model.Any())
+                        {
+                            foreach (var paquete in Model)
+                            {
+                                <tr>
+                                    <td>@paquete.Nombre</td>
+                                    <td>@paquete.Descripcion</td>
+                                    <td>@paquete.Precio.ToString("C")</td>
+                                    <td>
+                                        @paquete.FechaInicio.ToString("dd/MM/yyyy")
+                                        -
+                                        @paquete.FechaFin.ToString("dd/MM/yyyy")
+                                    </td>
+                                    <td>
+                                        @if (paquete.Activo)
+                                        {
+                                            <span class="badge bg-success">Activo</span>
+                                        }
+                                        else
+                                        {
+                                            <span class="badge bg-danger">Inactivo</span>
+                                        }
+                                    </td>
+                                    <td>
+                                        <div class="d-flex gap-2">
+
+                                            <a asp-action="Editar"
+                                               asp-route-id="@paquete.IdPaquete"
+                                               class="btn btn-sm btn-primary">
+                                                Editar
+                                            </a>
+
+                                            <form asp-action="CambiarEstado"
+                                                  asp-route-id="@paquete.IdPaquete"
+                                                  method="post"
+                                                  onsubmit="return confirm('¿Está seguro de cambiar el estado de este paquete?');">
+
+                                                @Html.AntiForgeryToken()
+
+                                                @if (paquete.Activo)
+                                                {
+                                                    <button type="submit"
+                                                            class="btn btn-sm btn-danger">
+                                                        Desactivar
+                                                    </button>
+                                                }
+                                                else
+                                                {
+                                                    <button type="submit"
+                                                            class="btn btn-sm btn-success">
+                                                        Activar
+                                                    </button>
+                                                }
+                                            </form>
+
+                                        </div>
+                                    </td>
+                                </tr>
+                            }
+                        }
+                        else
+                        {
+                            <tr>
+                                <td colspan="6"
+                                    class="text-center text-muted py-4">
+                                    No hay paquetes registrados.
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+
+                </table>
+            </div>
+
+        </div>
+    </div>
+</div>

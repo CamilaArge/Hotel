@@ -1,6 +1,10 @@
 ﻿@{
     ViewData["Title"] = "Inicio";
-    bool esPersonal = User.IsInRole(Roles.Administrador) || User.IsInRole(Roles.Recepcionista);
+
+    bool esPersonal = User.IsInRole(Roles.Administrador)
+        || User.IsInRole(Roles.Recepcionista);
+
+    bool esAdministrador = User.IsInRole(Roles.Administrador);
 }
 
 <div class="text-center mb-4">
@@ -9,75 +13,176 @@
     @if (User.Identity?.IsAuthenticated != true)
     {
         <p class="text-muted">Inicie sesión o regístrese para continuar.</p>
-        <a asp-controller="Account" asp-action="Login" class="btn btn-primary">Iniciar sesión</a>
-        <a asp-controller="Account" asp-action="Register" class="btn btn-outline-primary">Registrarse</a>
+
+        <a asp-controller="Account"
+           asp-action="Login"
+           class="btn btn-primary">
+            Iniciar sesión
+        </a>
+
+        <a asp-controller="Account"
+           asp-action="Register"
+           class="btn btn-outline-primary">
+            Registrarse
+        </a>
     }
 </div>
 
 <div class="row justify-content-center g-4">
+
     @if (esPersonal)
     {
+        <!-- Habitaciones -->
         <div class="col-md-4">
             <div class="card ht-card shadow-sm h-100">
                 <div class="card-body p-4">
                     <h4>Habitaciones</h4>
+
                     <p class="text-muted">
-                        @(User.IsInRole(Roles.Administrador)
+                        @(esAdministrador
                             ? "Agregar, editar, eliminar y consultar habitaciones y su estado."
                             : "Consultar habitaciones y actualizar su estado.")
                     </p>
-                    <a asp-controller="Habitacion" asp-action="ObtenerHabitaciones" class="btn btn-primary">Ir a habitaciones</a>
+
+                    <a asp-controller="Habitacion"
+                       asp-action="ObtenerHabitaciones"
+                       class="btn btn-primary">
+                        Ir a habitaciones
+                    </a>
                 </div>
             </div>
         </div>
+
+        <!-- Reservas -->
         <div class="col-md-4">
             <div class="card ht-card shadow-sm h-100">
                 <div class="card-body p-4">
                     <h4>Reservas</h4>
-                    <p class="text-muted">Registrar, buscar, modificar y cancelar reservas.</p>
-                    <a asp-controller="Reserva" asp-action="Index" class="btn btn-success">Ir a reservas</a>
+
+                    <p class="text-muted">
+                        Registrar, buscar, modificar y cancelar reservas.
+                    </p>
+
+                    <a asp-controller="Reserva"
+                       asp-action="Index"
+                       class="btn btn-success">
+                        Ir a reservas
+                    </a>
                 </div>
             </div>
         </div>
+
+        <!-- Pagos -->
         <div class="col-md-4">
             <div class="card ht-card shadow-sm h-100">
                 <div class="card-body p-4">
                     <h4>Pagos</h4>
+
                     <p class="text-muted">
-                        @(User.IsInRole(Roles.Administrador)
+                        @(esAdministrador
                             ? "Registrar pagos, consultar el historial y anular pagos."
                             : "Registrar pagos de las reservas.")
                     </p>
-                    @if (User.IsInRole(Roles.Administrador))
+
+                    @if (esAdministrador)
                     {
-                        <a asp-controller="Pago" asp-action="Index" class="btn btn-dark">Ir a pagos</a>
+                        <a asp-controller="Pago"
+                           asp-action="Index"
+                           class="btn btn-dark">
+                            Ir a pagos
+                        </a>
                     }
                     else
                     {
-                        <a asp-controller="Pago" asp-action="Buscar" class="btn btn-dark">Registrar pago</a>
+                        <a asp-controller="Pago"
+                           asp-action="Buscar"
+                           class="btn btn-dark">
+                            Registrar pago
+                        </a>
                     }
+                </div>
+            </div>
+        </div>
+
+        <!-- Usuarios: solamente administrador -->
+        @if (esAdministrador)
+        {
+            <div class="col-md-4">
+                <div class="card ht-card shadow-sm h-100">
+                    <div class="card-body p-4">
+                        <h4>Usuarios</h4>
+
+                        <p class="text-muted">
+                            Administrar usuarios, consultar sus datos y controlar sus estados.
+                        </p>
+
+                        <a asp-controller="Usuario"
+                           asp-action="Index"
+                           class="btn btn-secondary">
+                            Ir a usuarios
+                        </a>
+                    </div>
+                </div>
+            </div>
+        }
+
+        <!-- Paquetes -->
+        <div class="col-md-4">
+            <div class="card ht-card shadow-sm h-100">
+                <div class="card-body p-4">
+                    <h4>Paquetes</h4>
+
+                    <p class="text-muted">
+                        @(esAdministrador
+                            ? "Crear, editar y administrar los paquetes disponibles."
+                            : "Consultar los paquetes disponibles para los huéspedes.")
+                    </p>
+
+                    <a asp-controller="Paquete"
+                       asp-action="Index"
+                       class="btn btn-warning">
+                        Ir a paquetes
+                    </a>
                 </div>
             </div>
         </div>
     }
 
+    <!-- Opciones del cliente -->
     @if (User.IsInRole(Roles.Cliente))
     {
         <div class="col-md-5">
             <div class="card ht-card shadow-sm h-100">
                 <div class="card-body p-4">
                     <h4>Reservar</h4>
-                    <p class="text-muted">Busque habitaciones libres por fechas y haga su reserva.</p>
-                    <a asp-controller="Reserva" asp-action="ObtenerHabitaciones" class="btn btn-success">Habitaciones disponibles</a>
+
+                    <p class="text-muted">
+                        Busque habitaciones libres por fechas y haga su reserva.
+                    </p>
+
+                    <a asp-controller="Reserva"
+                       asp-action="ObtenerHabitaciones"
+                       class="btn btn-success">
+                        Habitaciones disponibles
+                    </a>
                 </div>
             </div>
         </div>
+
         <div class="col-md-5">
             <div class="card ht-card shadow-sm h-100">
                 <div class="card-body p-4">
                     <h4>Mis reservas</h4>
-                    <p class="text-muted">Consulte el detalle, el saldo o cancele sus reservas.</p>
-                    <a asp-controller="Reserva" asp-action="MisReservas" class="btn btn-primary">Ver mis reservas</a>
+
+                    <p class="text-muted">
+                        Consulte el detalle, el saldo o cancele sus reservas.
+                    </p>
+
+                    <a asp-controller="Reserva"
+                       asp-action="MisReservas"
+                       class="btn btn-primary">
+                        Ver mis reservas
+                    </a>
                 </div>
             </div>
         </div>

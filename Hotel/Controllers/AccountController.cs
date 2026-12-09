@@ -3,6 +3,8 @@ using Hotel.Services;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
+using Hotel.Data;
+using Microsoft.EntityFrameworkCore;
 
 namespace Hotel.Controllers
 {
@@ -11,15 +13,18 @@ namespace Hotel.Controllers
         private readonly UserManager<IdentityUser> _userManager;
         private readonly SignInManager<IdentityUser> _signInManager;
         private readonly UsuarioHotelService _usuarioHotelService;
+        private readonly HotelContext _contexto;
 
         public AccountController(
             UserManager<IdentityUser> userManager,
             SignInManager<IdentityUser> signInManager,
-            UsuarioHotelService usuarioHotelService)
+            UsuarioHotelService usuarioHotelService,
+            HotelContext contexto)
         {
             _userManager = userManager;
             _signInManager = signInManager;
             _usuarioHotelService = usuarioHotelService;
+            _contexto = contexto;
         }
 
         // GET: Account/Login
@@ -44,8 +49,30 @@ namespace Hotel.Controllers
                 return View(model);
             }
 
+            // Busca la cuenta en Identity.
+            var usuarioIdentity = await _userManager.FindByEmailAsync(
+                model.Email.Trim());
+
+            // Comprueba si el usuario está desactivado.
+            if (usuarioIdentity != null)
+            {
+                var usuarioLocal = await _contexto.Usuarios
+                    .AsNoTracking()
+                    .FirstOrDefaultAsync(u => u.IdentityId == usuarioIdentity.Id);
+
+                if (usuarioLocal != null && !usuarioLocal.Activo)
+                {
+                    ModelState.AddModelError(
+                        string.Empty,
+                        "Su cuenta se encuentra desactivada. Contacte al administrador.");
+
+                    return View(model);
+                }
+            }
+
+            // Intentar iniciar sesión.
             var resultado = await _signInManager.PasswordSignInAsync(
-                model.Email,
+                model.Email.Trim(),
                 model.Password,
                 model.RememberMe,
                 lockoutOnFailure: false);
@@ -124,7 +151,7 @@ namespace Hotel.Controllers
 
             try
             {
-                // Crear o vincular el registro en la tabla Usuario
+                // Crear o vincular el registro en la tabla Usuario.
                 _usuarioHotelService.AsegurarRegistroCliente(
                     usuario.Id,
                     model.Nombre,
@@ -141,7 +168,7 @@ namespace Hotel.Controllers
                 return View(model);
             }
 
-            // Iniciar sesión después de guardar correctamente los datos
+            // Iniciar sesión después de guardar correctamente los datos.
             await _signInManager.SignInAsync(
                 usuario, isPersistent: false);
 

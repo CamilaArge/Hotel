@@ -1,0 +1,134 @@
+﻿@model Hotel.Models.ReporteIngresosViewModel
+
+@{
+    ViewData["Title"] = "Reporte de ingresos";
+}
+
+<div class="container mt-4">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2>Reporte de ingresos</h2>
+        <a asp-controller="Reporte" asp-action="Index" class="btn btn-outline-secondary">
+            Volver a reservas
+        </a>
+    </div>
+
+    <!-- Filtro por fechas -->
+    <div class="card shadow-sm mb-4">
+        <div class="card-header">
+            <h5 class="mb-0">Filtrar ingresos por fecha</h5>
+        </div>
+
+        <div class="card-body">
+            <form asp-controller="Reporte" asp-action="Ingresos" method="post">
+                @Html.AntiForgeryToken()
+
+                <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
+                <div class="row">
+                    <div class="col-md-4 mb-3">
+                        <label asp-for="FechaInicio" class="form-label"></label>
+                        <input asp-for="FechaInicio" type="date" class="form-control" />
+                        <span asp-validation-for="FechaInicio" class="text-danger"></span>
+                    </div>
+
+                    <div class="col-md-4 mb-3">
+                        <label asp-for="FechaFin" class="form-label"></label>
+                        <input asp-for="FechaFin" type="date" class="form-control" />
+                        <span asp-validation-for="FechaFin" class="text-danger"></span>
+                    </div>
+
+                    <div class="col-md-4 mb-3 d-flex align-items-end">
+                        <button type="submit" class="btn btn-primary w-100">
+                            <i class="bi bi-search"></i> Generar reporte
+                        </button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Resumen -->
+    <div class="row mb-4">
+        <div class="col-md-6 mb-3">
+            <div class="card shadow-sm h-100">
+                <div class="card-body">
+                    <h6 class="text-muted">Cantidad de pagos</h6>
+                    <h3 class="mb-0">@Model.CantidadPagos</h3>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6 mb-3">
+            <div class="card shadow-sm h-100">
+                <div class="card-body">
+                    <h6 class="text-muted">Total de ingresos</h6>
+                    <h3 class="mb-0 text-success">@Model.TotalIngresos.ToString("C")</h3>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Tabla de ingresos -->
+    <div class="card shadow-sm">
+        <div class="card-header">
+            <h5 class="mb-0">Detalle de pagos aplicados</h5>
+        </div>
+
+        <div class="card-body">
+            @if (Model.Ingresos.Any())
+            {
+                <div class="table-responsive">
+                    <table class="table table-striped table-hover align-middle">
+                        <thead class="table-dark">
+                            <tr>
+                                <th>N.º Pago</th>
+                                <th>N.º Reserva</th>
+                                <th>Huésped</th>
+                                <th>Fecha de pago</th>
+                                <th>Método de pago</th>
+                                <th>Monto</th>
+                                <th>Estado</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @foreach (var ingreso in Model.Ingresos)
+                            {
+                                <tr>
+                                    <td>@ingreso.IdPago</td>
+                                    <td>@ingreso.IdReserva</td>
+                                    <td>@ingreso.Huesped</td>
+                                    <td>@ingreso.FechaPago.ToString("dd/MM/yyyy")</td>
+                                    <td>@ingreso.MetodoPago</td>
+                                    <td>@ingreso.Monto.ToString("C")</td>
+                                    <td>
+                                        <span class="badge bg-success">
+                                            @ingreso.Estado
+                                        </span>
+                                    </td>
+                                </tr>
+                            }
+                        </tbody>
+                        <tfoot>
+                            <tr class="table-light">
+                                <th colspan="5" class="text-end">Total recibido:</th>
+                                <th colspan="2">@Model.TotalIngresos.ToString("C")</th>
+                            </tr>
+                        </tfoot>
+                    </table>
+                </div>
+            }
+            else
+            {
+                <div class="alert alert-info mb-0">
+                    No hay pagos aplicados en el período seleccionado.
+                </div>
+            }
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

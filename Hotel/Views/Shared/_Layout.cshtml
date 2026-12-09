@@ -45,6 +45,42 @@
                                         <a class="nav-link" asp-controller="Pago" asp-action="Buscar">Pagos</a>
                                     }
                                 </li>
+                                <li class="nav-item dropdown">
+                                    <a class="nav-link dropdown-toggle"
+                                       href="#"
+                                       id="menuReportes"
+                                       role="button"
+                                       data-bs-toggle="dropdown"
+                                       aria-expanded="false">
+                                        Reportes
+                                    </a>
+
+                                    <ul class="dropdown-menu" aria-labelledby="menuReportes">
+                                        <li>
+                                            <a class="dropdown-item"
+                                               asp-controller="Reporte"
+                                               asp-action="Index">
+                                                Reporte de reservas
+                                            </a>
+                                        </li>
+
+                                        <li>
+                                            <a class="dropdown-item"
+                                               asp-controller="Reporte"
+                                               asp-action="Ingresos">
+                                                Reporte de ingresos
+                                            </a>
+                                        </li>
+
+                                        <li>
+                                            <a class="dropdown-item"
+                                               asp-controller="Reporte"
+                                               asp-action="Habitaciones">
+                                                Reporte de habitaciones
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </li>
                             }
 
                             @if (User.IsInRole(Roles.Cliente))

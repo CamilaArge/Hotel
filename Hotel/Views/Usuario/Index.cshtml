@@ -74,17 +74,6 @@
         <div class="table-responsive">
             <table class="table table-hover align-middle">
 
-                <thead>
-                    <tr>
-                        <th>Nombre</th>
-                        <th>Cédula</th>
-                        <th>Correo</th>
-                        <th>Teléfono</th>
-                        <th>Rol</th>
-                        <th>Estado</th>
-                    </tr>
-                </thead>
-
                 <tbody>
                     @if (Model.Any())
                     {
@@ -96,18 +85,58 @@
                                 <td>@usuario.Correo</td>
                                 <td>@usuario.Telefono</td>
                                 <td>@usuario.Rol</td>
+
+                                <!-- Columna Estado -->
                                 <td>
                                     @if (usuario.Activo)
                                     {
-                                        <span class="badge bg-success">
-                                            Activo
-                                        </span>
+                                        <span class="badge bg-success">Activo</span>
                                     }
                                     else
                                     {
-                                        <span class="badge bg-danger">
-                                            Inactivo
-                                        </span>
+                                        <span class="badge bg-danger">Inactivo</span>
+                                    }
+                                </td>
+
+                                <!-- Columna Acciones -->
+                                <td>
+                                    @if (User.IsInRole("Administrador"))
+                                    {
+                                        <div class="d-flex gap-2">
+
+                                            <a asp-action="Editar"
+                                               asp-route-id="@usuario.IdUsuario"
+                                               class="btn btn-sm btn-primary">
+                                                Editar
+                                            </a>
+
+                                            <form asp-action="CambiarEstado"
+                                                  asp-route-id="@usuario.IdUsuario"
+                                                  method="post"
+                                                  onsubmit="return confirm('¿Está seguro de cambiar el estado de este usuario?');">
+
+                                                @Html.AntiForgeryToken()
+
+                                                @if (usuario.Activo)
+                                                {
+                                                    <button type="submit"
+                                                            class="btn btn-sm btn-danger">
+                                                        Desactivar
+                                                    </button>
+                                                }
+                                                else
+                                                {
+                                                    <button type="submit"
+                                                            class="btn btn-sm btn-success">
+                                                        Activar
+                                                    </button>
+                                                }
+                                            </form>
+                                        </div>
+                                    }
+                                    else
+                                    {
+                                        <span class="text-muted">Sin permisos</span>
                                     }
                                 </td>
                             </tr>
@@ -116,7 +145,7 @@
                     else
                     {
                         <tr>
-                            <td colspan="6" class="text-center text-muted py-4">
+                            <td colspan="7" class="text-center text-muted py-4">
                                 No se encontraron usuarios.
                             </td>
                         </tr>

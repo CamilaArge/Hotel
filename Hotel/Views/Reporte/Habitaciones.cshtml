@@ -1,0 +1,147 @@
+﻿@model Hotel.Models.ReporteHabitacionesViewModel
+
+@{
+    ViewData["Title"] = "Reporte de habitaciones";
+}
+
+<div class="container mt-4">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2>Reporte de habitaciones</h2>
+
+        <a asp-controller="Reporte"
+           asp-action="Index"
+           class="btn btn-outline-secondary">
+            Volver a reservas
+        </a>
+    </div>
+
+    <div class="card shadow-sm mb-4">
+        <div class="card-header">
+            <h5 class="mb-0">Consultar disponibilidad</h5>
+        </div>
+
+        <div class="card-body">
+            <form asp-controller="Reporte"
+                  asp-action="Habitaciones"
+                  method="post">
+
+                @Html.AntiForgeryToken()
+
+                <div class="row">
+                    <div class="col-md-6 mb-3">
+                        <label asp-for="FechaConsulta"
+                               class="form-label"></label>
+
+                        <input asp-for="FechaConsulta"
+                               type="date"
+                               class="form-control" />
+                    </div>
+
+                    <div class="col-md-6 mb-3 d-flex align-items-end">
+                        <button type="submit"
+                                class="btn btn-primary w-100">
+                            Consultar habitaciones
+                        </button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Resumen -->
+    <div class="row mb-4">
+        <div class="col-md-3 mb-3">
+            <div class="card shadow-sm h-100">
+                <div class="card-body">
+                    <h6 class="text-muted">Total habitaciones</h6>
+                    <h3>@Model.TotalHabitaciones</h3>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3 mb-3">
+            <div class="card shadow-sm h-100">
+                <div class="card-body">
+                    <h6 class="text-muted">Ocupadas</h6>
+                    <h3 class="text-danger">@Model.HabitacionesOcupadas</h3>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3 mb-3">
+            <div class="card shadow-sm h-100">
+                <div class="card-body">
+                    <h6 class="text-muted">Disponibles</h6>
+                    <h3 class="text-success">@Model.HabitacionesDisponibles</h3>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3 mb-3">
+            <div class="card shadow-sm h-100">
+                <div class="card-body">
+                    <h6 class="text-muted">Mantenimiento</h6>
+                    <h3 class="text-warning">@Model.HabitacionesInactivas</h3>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Tabla -->
+    <div class="card shadow-sm">
+        <div class="card-header">
+            <h5 class="mb-0">Detalle de habitaciones</h5>
+        </div>
+
+        <div class="card-body">
+            @if (Model.Habitaciones.Any())
+            {
+                <div class="table-responsive">
+                    <table class="table table-striped table-hover align-middle">
+                        <thead class="table-dark">
+                            <tr>
+                                <th>Código</th>
+                                <th>Habitación</th>
+                                <th>Precio por noche</th>
+                                <th>Estado</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            @foreach (var habitacion in Model.Habitaciones)
+                            {
+                                <tr>
+                                    <td>@habitacion.Codigo</td>
+                                    <td>@habitacion.Nombre</td>
+                                    <td>@habitacion.PrecioPorNoche.ToString("C")</td>
+                                    <td>
+                                        @if (habitacion.Estado == "Ocupada")
+                                        {
+                                            <span class="badge bg-danger">Ocupada</span>
+                                        }
+                                        else if (habitacion.Estado == "Disponible")
+                                        {
+                                            <span class="badge bg-success">Disponible</span>
+                                        }
+                                        else
+                                        {
+                                            <span class="badge bg-warning text-dark">
+                                                Mantenimiento
+                                            </span>
+                                        }
+                                    </td>
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+                </div>
+            }
+            else
+            {
+                <div class="alert alert-info">
+                    No hay habitaciones registradas.
+                </div>
+            }
+        </div>
+    </div>
+</div>

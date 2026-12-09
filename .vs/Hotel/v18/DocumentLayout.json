@@ -3,20 +3,56 @@
   "WorkspaceRootPath": "D:\\Universidad\\2026\\Tercer Cuatrimestre 2026\\Hotel\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|d:\\universidad\\2026\\tercer cuatrimestre 2026\\hotel\\hotel\\controllers\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\controllers\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|d:\\universidad\\2026\\tercer cuatrimestre 2026\\hotel\\hotel\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|d:\\universidad\\2026\\tercer cuatrimestre 2026\\hotel\\hotel\\models\\usuarioviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\models\\usuarioviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|d:\\universidad\\2026\\tercer cuatrimestre 2026\\hotel\\hotel\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|d:\\universidad\\2026\\tercer cuatrimestre 2026\\hotel\\hotel\\views\\usuario\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\views\\usuario\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|d:\\universidad\\2026\\tercer cuatrimestre 2026\\hotel\\hotel\\views\\reporte\\habitaciones.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\views\\reporte\\habitaciones.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|d:\\universidad\\2026\\tercer cuatrimestre 2026\\hotel\\hotel\\views\\usuario\\crear.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\views\\usuario\\crear.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|d:\\universidad\\2026\\tercer cuatrimestre 2026\\hotel\\hotel\\controllers\\reportecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\controllers\\reportecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|d:\\universidad\\2026\\tercer cuatrimestre 2026\\hotel\\hotel\\models\\reportehabitacionesviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\models\\reportehabitacionesviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|d:\\universidad\\2026\\tercer cuatrimestre 2026\\hotel\\hotel\\views\\reporte\\ingresos.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\views\\reporte\\ingresos.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|d:\\universidad\\2026\\tercer cuatrimestre 2026\\hotel\\hotel\\models\\reporteingresosviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\models\\reporteingresosviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|d:\\universidad\\2026\\tercer cuatrimestre 2026\\hotel\\hotel\\views\\reporte\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\views\\reporte\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|d:\\universidad\\2026\\tercer cuatrimestre 2026\\hotel\\hotel\\models\\reportereservasviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\models\\reportereservasviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|d:\\universidad\\2026\\tercer cuatrimestre 2026\\hotel\\hotel\\views\\paquete\\crear.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\views\\paquete\\crear.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|d:\\universidad\\2026\\tercer cuatrimestre 2026\\hotel\\hotel\\views\\paquete\\editar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\views\\paquete\\editar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|d:\\universidad\\2026\\tercer cuatrimestre 2026\\hotel\\hotel\\views\\paquete\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\views\\paquete\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|d:\\universidad\\2026\\tercer cuatrimestre 2026\\hotel\\hotel\\controllers\\paquetecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\controllers\\paquetecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -259,54 +295,169 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "UsuarioController.cs",
-              "DocumentMoniker": "D:\\Universidad\\2026\\Tercer Cuatrimestre 2026\\Hotel\\Hotel\\Controllers\\UsuarioController.cs",
-              "RelativeDocumentMoniker": "Hotel\\Controllers\\UsuarioController.cs",
-              "ToolTip": "D:\\Universidad\\2026\\Tercer Cuatrimestre 2026\\Hotel\\Hotel\\Controllers\\UsuarioController.cs",
-              "RelativeToolTip": "Hotel\\Controllers\\UsuarioController.cs",
-              "ViewState": "AgIAAH4AAAAAAAAAAAAAAAwAAAAYAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-26T02:51:35.052Z",
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Universidad\\2026\\Tercer Cuatrimestre 2026\\Hotel\\Hotel\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Hotel\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\Universidad\\2026\\Tercer Cuatrimestre 2026\\Hotel\\Hotel\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Hotel\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAIwGgAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-07T04:08:55.396Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "UsuarioViewModel.cs",
-              "DocumentMoniker": "D:\\Universidad\\2026\\Tercer Cuatrimestre 2026\\Hotel\\Hotel\\Models\\UsuarioViewModel.cs",
-              "RelativeDocumentMoniker": "Hotel\\Models\\UsuarioViewModel.cs",
-              "ToolTip": "D:\\Universidad\\2026\\Tercer Cuatrimestre 2026\\Hotel\\Hotel\\Models\\UsuarioViewModel.cs",
-              "RelativeToolTip": "Hotel\\Models\\UsuarioViewModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAYAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-26T02:51:15.513Z",
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\Universidad\\2026\\Tercer Cuatrimestre 2026\\Hotel\\Hotel\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Hotel\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\Universidad\\2026\\Tercer Cuatrimestre 2026\\Hotel\\Hotel\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Hotel\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAYwEwAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-07T04:07:17.13Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "D:\\Universidad\\2026\\Tercer Cuatrimestre 2026\\Hotel\\Hotel\\Views\\Usuario\\Index.cshtml",
-              "RelativeDocumentMoniker": "Hotel\\Views\\Usuario\\Index.cshtml",
-              "ToolTip": "D:\\Universidad\\2026\\Tercer Cuatrimestre 2026\\Hotel\\Hotel\\Views\\Usuario\\Index.cshtml",
-              "RelativeToolTip": "Hotel\\Views\\Usuario\\Index.cshtml",
-              "ViewState": "AgIAAGkAAAAAAAAAAAAAAHgAAAAhAAAAAAAAAA==",
+              "Title": "Habitaciones.cshtml",
+              "DocumentMoniker": "D:\\Universidad\\2026\\Tercer Cuatrimestre 2026\\Hotel\\Hotel\\Views\\Reporte\\Habitaciones.cshtml",
+              "RelativeDocumentMoniker": "Hotel\\Views\\Reporte\\Habitaciones.cshtml",
+              "ToolTip": "D:\\Universidad\\2026\\Tercer Cuatrimestre 2026\\Hotel\\Hotel\\Views\\Reporte\\Habitaciones.cshtml",
+              "RelativeToolTip": "Hotel\\Views\\Reporte\\Habitaciones.cshtml",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAkwJIAAAAGAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-26T02:45:01.746Z",
+              "WhenOpened": "2026-12-07T04:05:18.153Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ReporteHabitacionesViewModel.cs",
+              "DocumentMoniker": "D:\\Universidad\\2026\\Tercer Cuatrimestre 2026\\Hotel\\Hotel\\Models\\ReporteHabitacionesViewModel.cs",
+              "RelativeDocumentMoniker": "Hotel\\Models\\ReporteHabitacionesViewModel.cs",
+              "ToolTip": "D:\\Universidad\\2026\\Tercer Cuatrimestre 2026\\Hotel\\Hotel\\Models\\ReporteHabitacionesViewModel.cs",
+              "RelativeToolTip": "Hotel\\Models\\ReporteHabitacionesViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T04:02:39.694Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Ingresos.cshtml",
+              "DocumentMoniker": "D:\\Universidad\\2026\\Tercer Cuatrimestre 2026\\Hotel\\Hotel\\Views\\Reporte\\Ingresos.cshtml",
+              "RelativeDocumentMoniker": "Hotel\\Views\\Reporte\\Ingresos.cshtml",
+              "ToolTip": "D:\\Universidad\\2026\\Tercer Cuatrimestre 2026\\Hotel\\Hotel\\Views\\Reporte\\Ingresos.cshtml",
+              "RelativeToolTip": "Hotel\\Views\\Reporte\\Ingresos.cshtml",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAkwIUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-07T03:59:57.464Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ReporteIngresosViewModel.cs",
+              "DocumentMoniker": "D:\\Universidad\\2026\\Tercer Cuatrimestre 2026\\Hotel\\Hotel\\Models\\ReporteIngresosViewModel.cs",
+              "RelativeDocumentMoniker": "Hotel\\Models\\ReporteIngresosViewModel.cs",
+              "ToolTip": "D:\\Universidad\\2026\\Tercer Cuatrimestre 2026\\Hotel\\Hotel\\Models\\ReporteIngresosViewModel.cs",
+              "RelativeToolTip": "Hotel\\Models\\ReporteIngresosViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T03:57:29.083Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Universidad\\2026\\Tercer Cuatrimestre 2026\\Hotel\\Hotel\\Views\\Reporte\\Index.cshtml",
+              "RelativeDocumentMoniker": "Hotel\\Views\\Reporte\\Index.cshtml",
+              "ToolTip": "D:\\Universidad\\2026\\Tercer Cuatrimestre 2026\\Hotel\\Hotel\\Views\\Reporte\\Index.cshtml",
+              "RelativeToolTip": "Hotel\\Views\\Reporte\\Index.cshtml",
+              "ViewState": "AgIAAFkAAAAAAAAAAAAkwH8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-07T03:55:00.53Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "Crear.cshtml",
-              "DocumentMoniker": "D:\\Universidad\\2026\\Tercer Cuatrimestre 2026\\Hotel\\Hotel\\Views\\Usuario\\Crear.cshtml",
-              "RelativeDocumentMoniker": "Hotel\\Views\\Usuario\\Crear.cshtml",
-              "ToolTip": "D:\\Universidad\\2026\\Tercer Cuatrimestre 2026\\Hotel\\Hotel\\Views\\Usuario\\Crear.cshtml",
-              "RelativeToolTip": "Hotel\\Views\\Usuario\\Crear.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA3AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-26T02:43:50.196Z",
+              "Title": "ReporteController.cs",
+              "DocumentMoniker": "D:\\Universidad\\2026\\Tercer Cuatrimestre 2026\\Hotel\\Hotel\\Controllers\\ReporteController.cs",
+              "RelativeDocumentMoniker": "Hotel\\Controllers\\ReporteController.cs",
+              "ToolTip": "D:\\Universidad\\2026\\Tercer Cuatrimestre 2026\\Hotel\\Hotel\\Controllers\\ReporteController.cs",
+              "RelativeToolTip": "Hotel\\Controllers\\ReporteController.cs",
+              "ViewState": "AgIAAJEAAAAAAAAAAAAzwLgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T03:53:47.851Z",
               "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ReporteReservasViewModel.cs",
+              "DocumentMoniker": "D:\\Universidad\\2026\\Tercer Cuatrimestre 2026\\Hotel\\Hotel\\Models\\ReporteReservasViewModel.cs",
+              "RelativeDocumentMoniker": "Hotel\\Models\\ReporteReservasViewModel.cs",
+              "ToolTip": "D:\\Universidad\\2026\\Tercer Cuatrimestre 2026\\Hotel\\Hotel\\Models\\ReporteReservasViewModel.cs",
+              "RelativeToolTip": "Hotel\\Models\\ReporteReservasViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T03:52:29.819Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Crear.cshtml",
+              "DocumentMoniker": "D:\\Universidad\\2026\\Tercer Cuatrimestre 2026\\Hotel\\Hotel\\Views\\Paquete\\Crear.cshtml",
+              "RelativeDocumentMoniker": "Hotel\\Views\\Paquete\\Crear.cshtml",
+              "ToolTip": "D:\\Universidad\\2026\\Tercer Cuatrimestre 2026\\Hotel\\Hotel\\Views\\Paquete\\Crear.cshtml",
+              "RelativeToolTip": "Hotel\\Views\\Paquete\\Crear.cshtml",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAkwGgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-07T03:49:08.827Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Editar.cshtml",
+              "DocumentMoniker": "D:\\Universidad\\2026\\Tercer Cuatrimestre 2026\\Hotel\\Hotel\\Views\\Paquete\\Editar.cshtml",
+              "RelativeDocumentMoniker": "Hotel\\Views\\Paquete\\Editar.cshtml",
+              "ToolTip": "D:\\Universidad\\2026\\Tercer Cuatrimestre 2026\\Hotel\\Hotel\\Views\\Paquete\\Editar.cshtml",
+              "RelativeToolTip": "Hotel\\Views\\Paquete\\Editar.cshtml",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAIwFEAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-07T03:41:19.253Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Universidad\\2026\\Tercer Cuatrimestre 2026\\Hotel\\Hotel\\Views\\Paquete\\Index.cshtml",
+              "RelativeDocumentMoniker": "Hotel\\Views\\Paquete\\Index.cshtml",
+              "ToolTip": "D:\\Universidad\\2026\\Tercer Cuatrimestre 2026\\Hotel\\Hotel\\Views\\Paquete\\Index.cshtml",
+              "RelativeToolTip": "Hotel\\Views\\Paquete\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-07T03:39:46.951Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "PaqueteController.cs",
+              "DocumentMoniker": "D:\\Universidad\\2026\\Tercer Cuatrimestre 2026\\Hotel\\Hotel\\Controllers\\PaqueteController.cs",
+              "RelativeDocumentMoniker": "Hotel\\Controllers\\PaqueteController.cs",
+              "ToolTip": "D:\\Universidad\\2026\\Tercer Cuatrimestre 2026\\Hotel\\Hotel\\Controllers\\PaqueteController.cs",
+              "RelativeToolTip": "Hotel\\Controllers\\PaqueteController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T03:37:42.221Z"
             }
           ]
         },

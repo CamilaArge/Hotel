@@ -119,6 +119,30 @@ build_metadata.AdditionalFiles.CssScope =
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUGFnb1xfRXN0YWRvUGFnby5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
+[D:/Universidad/2026/Tercer Cuatrimestre 2026/Hotel/Hotel/Views/Paquete/Crear.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUGFxdWV0ZVxDcmVhci5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Universidad/2026/Tercer Cuatrimestre 2026/Hotel/Hotel/Views/Paquete/Editar.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUGFxdWV0ZVxFZGl0YXIuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Universidad/2026/Tercer Cuatrimestre 2026/Hotel/Hotel/Views/Paquete/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUGFxdWV0ZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Universidad/2026/Tercer Cuatrimestre 2026/Hotel/Hotel/Views/Reporte/Habitaciones.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUmVwb3J0ZVxIYWJpdGFjaW9uZXMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Universidad/2026/Tercer Cuatrimestre 2026/Hotel/Hotel/Views/Reporte/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUmVwb3J0ZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Universidad/2026/Tercer Cuatrimestre 2026/Hotel/Hotel/Views/Reporte/Ingresos.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUmVwb3J0ZVxJbmdyZXNvcy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
 [D:/Universidad/2026/Tercer Cuatrimestre 2026/Hotel/Hotel/Views/Reserva/AgregarReserva.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUmVzZXJ2YVxBZ3JlZ2FyUmVzZXJ2YS5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
@@ -193,6 +217,10 @@ build_metadata.AdditionalFiles.CssScope =
 
 [D:/Universidad/2026/Tercer Cuatrimestre 2026/Hotel/Hotel/Views/Usuario/Crear.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXN1YXJpb1xDcmVhci5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Universidad/2026/Tercer Cuatrimestre 2026/Hotel/Hotel/Views/Usuario/Editar.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXN1YXJpb1xFZGl0YXIuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
 [D:/Universidad/2026/Tercer Cuatrimestre 2026/Hotel/Hotel/Views/Usuario/Index.cshtml]
