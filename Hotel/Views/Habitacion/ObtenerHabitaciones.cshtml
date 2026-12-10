@@ -8,7 +8,7 @@
 <div class="d-flex justify-content-between align-items-center mb-3">
     <div>
         <h3 class="mb-0">Habitaciones</h3>
-        <small class="text-muted">@Model.Count en total · Ocupada = tiene una reserva en curso hoy</small>
+        <small class="text-muted">@Model.Count en total</small>
     </div>
     @if (esAdmin)
     {
@@ -55,7 +55,11 @@
                             <td>@item.Ubicacion</td>
                             <td>@item.TipoTexto</td>
                             <td>@item.PrecioPorNoche.Colones()</td>
-                            <td><partial name="_EstadoBadge" model="item.EstadoOperativo" /></td>
+                            <td>
+                                <span class="@(item.EstadoOperativo == EstadosHabitacion.Disponible ? "text-success" : item.EstadoOperativo == EstadosHabitacion.Ocupada ? "text-primary" : "text-secondary")">
+                                    @item.EstadoOperativo
+                                </span>
+                            </td>
                             <td class="text-nowrap text-end">
                                 @if (esAdmin)
                                 {

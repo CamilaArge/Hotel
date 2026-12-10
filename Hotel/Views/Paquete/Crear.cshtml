@@ -4,12 +4,12 @@
     ViewData["Title"] = "Crear paquete";
 }
 
-<div class="container mt-4">
+<div class="ht-page">
 
     <div class="row justify-content-center">
         <div class="col-lg-7">
 
-            <div class="card shadow-sm">
+            <div class="card ht-card shadow-sm">
                 <div class="card-body p-4">
 
                     <h2 class="mb-2">Nuevo paquete</h2>
@@ -70,6 +70,32 @@
                                 <span asp-validation-for="FechaFin"
                                       class="text-danger"></span>
                             </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Servicios incluidos</label>
+
+                            @if (Model.ServiciosDisponibles.Any())
+                            {
+                                foreach (var servicio in Model.ServiciosDisponibles)
+                                {
+                                    <div class="form-check">
+                                        <input class="form-check-input"
+                                               type="checkbox"
+                                               name="ServiciosSeleccionados"
+                                               value="@servicio.IdServicio"
+                                               id="servicio_@servicio.IdServicio"
+                                               @(Model.ServiciosSeleccionados.Contains(servicio.IdServicio) ? "checked" : "") />
+                                        <label class="form-check-label" for="servicio_@servicio.IdServicio">
+                                            @servicio.Nombre
+                                        </label>
+                                    </div>
+                                }
+                            }
+                            else
+                            {
+                                <div class="text-muted">No hay servicios registrados.</div>
+                            }
                         </div>
 
                         <div class="form-check mb-4">

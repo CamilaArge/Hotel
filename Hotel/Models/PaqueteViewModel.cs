@@ -1,4 +1,5 @@
 ﻿using System.ComponentModel.DataAnnotations;
+using Hotel.Data.Entidades;
 
 namespace Hotel.Models
 {
@@ -32,5 +33,9 @@ namespace Hotel.Models
 
         [Display(Name = "Activo")]
         public bool Activo { get; set; } = true;
+
+        public List<int> ServiciosSeleccionados { get; set; } = new();
+
+        public List<ServicioEntidad> ServiciosDisponibles { get; set; } = new();
     }
 }

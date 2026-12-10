@@ -34,7 +34,7 @@
     {
         <!-- Habitaciones -->
         <div class="col-md-4">
-            <div class="card ht-card shadow-sm h-100">
+            <div class="card ht-card ht-feature shadow-sm h-100">
                 <div class="card-body p-4">
                     <h4>Habitaciones</h4>
 
@@ -55,7 +55,7 @@
 
         <!-- Reservas -->
         <div class="col-md-4">
-            <div class="card ht-card shadow-sm h-100">
+            <div class="card ht-card ht-feature shadow-sm h-100">
                 <div class="card-body p-4">
                     <h4>Reservas</h4>
 
@@ -74,7 +74,7 @@
 
         <!-- Pagos -->
         <div class="col-md-4">
-            <div class="card ht-card shadow-sm h-100">
+            <div class="card ht-card ht-feature shadow-sm h-100">
                 <div class="card-body p-4">
                     <h4>Pagos</h4>
 
@@ -108,7 +108,7 @@
         @if (esAdministrador)
         {
             <div class="col-md-4">
-                <div class="card ht-card shadow-sm h-100">
+                <div class="card ht-card ht-feature shadow-sm h-100">
                     <div class="card-body p-4">
                         <h4>Usuarios</h4>
 
@@ -128,7 +128,7 @@
 
         <!-- Paquetes -->
         <div class="col-md-4">
-            <div class="card ht-card shadow-sm h-100">
+            <div class="card ht-card ht-feature shadow-sm h-100">
                 <div class="card-body p-4">
                     <h4>Paquetes</h4>
 
@@ -152,12 +152,12 @@
     @if (User.IsInRole(Roles.Cliente))
     {
         <div class="col-md-5">
-            <div class="card ht-card shadow-sm h-100">
+            <div class="card ht-card ht-feature shadow-sm h-100">
                 <div class="card-body p-4">
                     <h4>Reservar</h4>
 
                     <p class="text-muted">
-                        Busque habitaciones libres por fechas y haga su reserva.
+                        Consulta las habitaciones disponibles para tus fechas y realiza tu reserva.
                     </p>
 
                     <a asp-controller="Reserva"
@@ -170,7 +170,7 @@
         </div>
 
         <div class="col-md-5">
-            <div class="card ht-card shadow-sm h-100">
+            <div class="card ht-card ht-feature shadow-sm h-100">
                 <div class="card-body p-4">
                     <h4>Mis reservas</h4>
 

@@ -13,7 +13,12 @@
 
                 <partial name="_Mensajes" />
 
-                <p>Estado actual: <partial name="_EstadoBadge" model="Model.EstadoOperativo" /></p>
+                <p>
+                    Estado actual:
+                    <span class="@(Model.EstadoOperativo == EstadosHabitacion.Disponible ? "text-success" : Model.EstadoOperativo == EstadosHabitacion.Ocupada ? "text-primary" : "text-secondary")">
+                        @Model.EstadoOperativo
+                    </span>
+                </p>
 
                 <form asp-action="ActualizarEstado" asp-route-id="@Model.IdHabitacion" method="post" class="d-flex gap-2">
                     @if (Model.Estado)

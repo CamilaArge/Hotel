@@ -1,0 +1,86 @@
+@model Hotel.Models.ReporteDashboardViewModel
+
+@{
+    ViewData["Title"] = "Dashboard";
+    decimal maximo = Model.IngresosPorMes.Any() ? Model.IngresosPorMes.Max(i => i.Total) : 0;
+    if (maximo <= 0)
+    {
+        maximo = 1;
+    }
+}
+
+<div class="ht-page">
+    <h2 class="mb-4">Dashboard</h2>
+
+    <div class="row mb-4">
+        <div class="col-md-3 mb-3">
+            <div class="card ht-card ht-stat shadow-sm h-100">
+                <div class="card-body">
+                    <h6 class="text-muted">Reservas activas</h6>
+                    <h3 class="mb-0">@Model.ReservasActivas</h3>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3 mb-3">
+            <div class="card ht-card ht-stat shadow-sm h-100">
+                <div class="card-body">
+                    <h6 class="text-muted">Ocupación hoy</h6>
+                    <h3 class="mb-0">@Model.Ocupacion.ToString("0.#") %</h3>
+                    <small class="text-muted">@Model.HabitacionesOcupadas de @Model.TotalHabitaciones habitaciones</small>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3 mb-3">
+            <div class="card ht-card ht-stat shadow-sm h-100">
+                <div class="card-body">
+                    <h6 class="text-muted">Ingresos del mes</h6>
+                    <h3 class="mb-0 text-success">@Model.IngresosMes.Colones()</h3>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3 mb-3">
+            <div class="card ht-card ht-stat shadow-sm h-100">
+                <div class="card-body">
+                    <h6 class="text-muted">Pagos pendientes</h6>
+                    <h3 class="mb-0 text-danger">@Model.PagosPendientes.Colones()</h3>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="card ht-card shadow-sm">
+        <div class="card-header">
+            <h5 class="mb-0">Ingresos por mes</h5>
+        </div>
+
+        <div class="card-body">
+            @foreach (var mes in Model.IngresosPorMes)
+            {
+                int porcentaje = (int)Math.Round(mes.Total * 100 / maximo);
+
+                <div class="mb-3">
+                    <div class="d-flex justify-content-between">
+                        <span>@mes.Mes</span>
+                        <span>@mes.Total.Colones()</span>
+                    </div>
+
+                    <div class="progress">
+                        <div class="progress-bar bg-success"
+                             role="progressbar"
+                             style="width: @(porcentaje)%"></div>
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+
+    <div class="d-flex flex-wrap gap-2 mt-4">
+        <a asp-action="Index" class="btn btn-outline-primary">Reporte de reservas</a>
+        <a asp-action="Ingresos" class="btn btn-outline-primary">Reporte de ingresos</a>
+        <a asp-action="PagosPendientes" class="btn btn-outline-primary">Pagos pendientes</a>
+        <a asp-action="Habitaciones" class="btn btn-outline-primary">Reporte de habitaciones</a>
+    </div>
+</div>

@@ -2,9 +2,11 @@
 
 @{
     ViewData["Title"] = "Paquetes";
+    var servicios = (Dictionary<int, string>)ViewBag.Servicios;
+    bool esAdministrador = User.IsInRole(Roles.Administrador);
 }
 
-<div class="container mt-4">
+<div class="ht-page">
 
     <div class="d-flex justify-content-between align-items-center mb-4">
         <div>
@@ -12,9 +14,12 @@
             <p class="text-muted">Administración de paquetes del hotel.</p>
         </div>
 
-        <a asp-action="Crear" class="btn btn-success">
-            Nuevo paquete
-        </a>
+        @if (esAdministrador)
+        {
+            <a asp-action="Crear" class="btn btn-success">
+                Nuevo paquete
+            </a>
+        }
     </div>
 
     @if (TempData["Mensaje"] != null)
@@ -26,7 +31,7 @@
         </div>
     }
 
-    <div class="card shadow-sm">
+    <div class="card ht-card shadow-sm">
         <div class="card-body">
 
             <div class="table-responsive">
@@ -36,10 +41,14 @@
                         <tr>
                             <th>Nombre</th>
                             <th>Descripción</th>
+                            <th>Servicios incluidos</th>
                             <th>Precio</th>
                             <th>Vigencia</th>
                             <th>Estado</th>
-                            <th>Acciones</th>
+                            @if (esAdministrador)
+                            {
+                                <th>Acciones</th>
+                            }
                         </tr>
                     </thead>
 
@@ -51,6 +60,7 @@
                                 <tr>
                                     <td>@paquete.Nombre</td>
                                     <td>@paquete.Descripcion</td>
+                                    <td>@(servicios.ContainsKey(paquete.IdPaquete) ? servicios[paquete.IdPaquete] : "Sin servicios")</td>
                                     <td>@paquete.Precio.ToString("C")</td>
                                     <td>
                                         @paquete.FechaInicio.ToString("dd/MM/yyyy")
@@ -67,47 +77,50 @@
                                             <span class="badge bg-danger">Inactivo</span>
                                         }
                                     </td>
-                                    <td>
-                                        <div class="d-flex gap-2">
+                                    @if (esAdministrador)
+                                    {
+                                        <td>
+                                            <div class="d-flex gap-2">
 
-                                            <a asp-action="Editar"
-                                               asp-route-id="@paquete.IdPaquete"
-                                               class="btn btn-sm btn-primary">
-                                                Editar
-                                            </a>
+                                                <a asp-action="Editar"
+                                                   asp-route-id="@paquete.IdPaquete"
+                                                   class="btn btn-sm btn-primary">
+                                                    Editar
+                                                </a>
 
-                                            <form asp-action="CambiarEstado"
-                                                  asp-route-id="@paquete.IdPaquete"
-                                                  method="post"
-                                                  onsubmit="return confirm('¿Está seguro de cambiar el estado de este paquete?');">
+                                                <form asp-action="CambiarEstado"
+                                                      asp-route-id="@paquete.IdPaquete"
+                                                      method="post"
+                                                      onsubmit="return confirm('¿Está seguro de cambiar el estado de este paquete?');">
 
-                                                @Html.AntiForgeryToken()
+                                                    @Html.AntiForgeryToken()
 
-                                                @if (paquete.Activo)
-                                                {
-                                                    <button type="submit"
-                                                            class="btn btn-sm btn-danger">
-                                                        Desactivar
-                                                    </button>
-                                                }
-                                                else
-                                                {
-                                                    <button type="submit"
-                                                            class="btn btn-sm btn-success">
-                                                        Activar
-                                                    </button>
-                                                }
-                                            </form>
+                                                    @if (paquete.Activo)
+                                                    {
+                                                        <button type="submit"
+                                                                class="btn btn-sm btn-danger">
+                                                            Desactivar
+                                                        </button>
+                                                    }
+                                                    else
+                                                    {
+                                                        <button type="submit"
+                                                                class="btn btn-sm btn-success">
+                                                            Activar
+                                                        </button>
+                                                    }
+                                                </form>
 
-                                        </div>
-                                    </td>
+                                            </div>
+                                        </td>
+                                    }
                                 </tr>
                             }
                         }
                         else
                         {
                             <tr>
-                                <td colspan="6"
+                                <td colspan="@(esAdministrador ? 7 : 6)"
                                     class="text-center text-muted py-4">
                                     No hay paquetes registrados.
                                 </td>

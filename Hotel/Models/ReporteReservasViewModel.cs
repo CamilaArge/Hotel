@@ -33,6 +33,10 @@ namespace Hotel.Models
 
         public decimal MontoTotal { get; set; }
 
+        public decimal Pagado { get; set; }
+
+        public decimal Saldo { get; set; }
+
         public bool Estado { get; set; }
     }
 }

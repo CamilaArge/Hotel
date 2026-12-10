@@ -10,7 +10,7 @@ var builder = WebApplication.CreateBuilder(args);
 
 builder.Services.AddControllersWithViews();
 
-// Base de datos
+
 builder.Services.AddDbContext<HotelContext>(options =>
     options.UseSqlServer(
         builder.Configuration.GetConnectionString("Contexto")));
@@ -42,10 +42,11 @@ builder.Services.AddScoped<ReservaService>();
 builder.Services.AddScoped<TipoHabitacionService>();
 builder.Services.AddScoped<UsuarioHotelService>();
 builder.Services.AddScoped<PagoService>();
+builder.Services.AddScoped<ExportacionService>();
 
 var app = builder.Build();
 
-// Crear roles si no existen
+
 using (var scope = app.Services.CreateScope())
 {
     var roleManager = scope.ServiceProvider

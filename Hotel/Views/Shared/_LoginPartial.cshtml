@@ -1,4 +1,4 @@
-@inject Hotel.Services.UsuarioHotelService UsuarioHotelService
+﻿@inject Hotel.Services.UsuarioHotelService UsuarioHotelService
 
 @using System.Security.Claims
 
@@ -9,15 +9,18 @@
         : "Usuario";
 }
 
-<ul class="navbar-nav">
+<ul class="navbar-nav align-items-lg-center ht-user-nav">
     @if (User.Identity?.IsAuthenticated == true)
     {
         <li class="nav-item">
-            <span class="nav-link text-white-50">Hola @nombreUsuario</span>
+            <span class="ht-user">
+                <span class="ht-avatar">@(string.IsNullOrEmpty(nombreUsuario) ? "U" : nombreUsuario.Substring(0, 1).ToUpper())</span>
+                <span class="ht-user-name">@nombreUsuario</span>
+            </span>
         </li>
         <li class="nav-item">
             <form asp-controller="Account" asp-action="LogOff" method="post" class="d-inline">
-                <button type="submit" class="nav-link btn btn-link">Cerrar sesión</button>
+                <button type="submit" class="btn btn-outline-light btn-sm ht-btn-salir">Cerrar sesión</button>
             </form>
         </li>
     }
@@ -27,7 +30,7 @@
             <a class="nav-link" asp-controller="Account" asp-action="Register">Registrarse</a>
         </li>
         <li class="nav-item">
-            <a class="nav-link" asp-controller="Account" asp-action="Login">Iniciar sesión</a>
+            <a class="btn btn-warning btn-sm ht-btn-entrar" asp-controller="Account" asp-action="Login">Iniciar sesión</a>
         </li>
     }
 </ul>

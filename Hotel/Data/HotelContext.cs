@@ -18,6 +18,8 @@ namespace Hotel.Data
         public DbSet<PaqueteEntidad> Paquetes { get; set; }
         public DbSet<PagoEntidad> Pagos { get; set; }
         public DbSet<AnulacionPagoEntidad> AnulacionesPago { get; set; }
+        public DbSet<ServicioEntidad> Servicios { get; set; }
+        public DbSet<PaqueteServicioEntidad> PaqueteServicios { get; set; }
         protected override void OnModelCreating(ModelBuilder builder)
         {
             base.OnModelCreating(builder);
@@ -74,6 +76,21 @@ namespace Hotel.Data
                 .HasOne<HabitacionEntidad>()
                 .WithMany()
                 .HasForeignKey(r => r.IdHabitacion)
+                .OnDelete(DeleteBehavior.Restrict);
+
+            builder.Entity<PaqueteServicioEntidad>()
+                .HasKey(ps => new { ps.IdPaquete, ps.IdServicio });
+
+            builder.Entity<PaqueteServicioEntidad>()
+                .HasOne<PaqueteEntidad>()
+                .WithMany()
+                .HasForeignKey(ps => ps.IdPaquete)
+                .OnDelete(DeleteBehavior.Restrict);
+
+            builder.Entity<PaqueteServicioEntidad>()
+                .HasOne<ServicioEntidad>()
+                .WithMany()
+                .HasForeignKey(ps => ps.IdServicio)
                 .OnDelete(DeleteBehavior.Restrict);
 
             // Reserva - Paquete

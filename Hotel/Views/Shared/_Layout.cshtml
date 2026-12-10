@@ -1,4 +1,10 @@
-﻿<!DOCTYPE html>
+﻿@{
+    string controladorActual = ViewContext.RouteData.Values["controller"]?.ToString() ?? "";
+    string accionActual = ViewContext.RouteData.Values["action"]?.ToString() ?? "";
+    string Activo(string controlador, string? accion = null) =>
+        controladorActual == controlador && (accion == null || accionActual == accion) ? "active" : "";
+}
+<!DOCTYPE html>
 <html lang="es">
 <head>
     <meta charset="utf-8" />
@@ -7,11 +13,17 @@
     <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
     <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
 </head>
-<body>
+<body class="d-flex flex-column min-vh-100">
     <header>
-        <nav class="navbar navbar-expand-sm navbar-dark ht-navbar mb-4">
+        <nav class="navbar navbar-expand-lg navbar-dark ht-navbar shadow-sm">
             <div class="container">
-                <a class="navbar-brand" asp-controller="Home" asp-action="Index">Hotel los Patitos</a>
+                <a class="navbar-brand d-flex align-items-center" asp-controller="Home" asp-action="Index">
+                    <img src="~/img/logo-patito.png" alt="" width="46" height="46" class="ht-logo" />
+                    <span class="ht-brand-text">
+                        <span class="ht-brand-small">Hotel</span>
+                        <span class="ht-brand-name">los Patitos</span>
+                    </span>
+                </a>
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
                         aria-controls="menu" aria-expanded="false" aria-label="Mostrar menú">
                     <span class="navbar-toggler-icon"></span>
@@ -21,75 +33,71 @@
                         @if (User.Identity?.IsAuthenticated == true)
                         {
                             <li class="nav-item">
-                                <a class="nav-link" asp-controller="Home" asp-action="Index">Inicio</a>
+                                <a class="nav-link @Activo("Home")" asp-controller="Home" asp-action="Index">Inicio</a>
                             </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link @Activo("Paquete")" asp-controller="Paquete" asp-action="Index">Paquetes</a>
+                            </li>
+
+                            @if (User.IsInRole(Roles.Administrador))
+                            {
+                                <li class="nav-item">
+                                    <a class="nav-link @Activo("Servicio")" asp-controller="Servicio" asp-action="Index">Servicios</a>
+                                </li>
+                            }
 
                             @if (User.IsInRole(Roles.Administrador) || User.IsInRole(Roles.Recepcionista))
                             {
                                 <li class="nav-item">
-                                    <a class="nav-link" asp-controller="Habitacion" asp-action="ObtenerHabitaciones">Habitaciones</a>
+                                    <a class="nav-link @Activo("Habitacion")" asp-controller="Habitacion" asp-action="ObtenerHabitaciones">Habitaciones</a>
                                 </li>
                                 <li class="nav-item">
-                                    <a class="nav-link" asp-controller="Reserva" asp-action="Index">Reservas</a>
+                                    <a class="nav-link @Activo("Reserva")" asp-controller="Reserva" asp-action="Index">Reservas</a>
                                 </li>
                                 <li class="nav-item">
-                                    <a class="nav-link" asp-controller="Usuario" asp-action="Index">Usuarios</a>
+                                    <a class="nav-link @Activo("Usuario")" asp-controller="Usuario" asp-action="Index">Usuarios</a>
                                 </li>
                                 <li class="nav-item">
                                     @if (User.IsInRole(Roles.Administrador))
                                     {
-                                        <a class="nav-link" asp-controller="Pago" asp-action="Index">Pagos</a>
+                                        <a class="nav-link @Activo("Pago")" asp-controller="Pago" asp-action="Index">Pagos</a>
                                     }
                                     else
                                     {
-                                        <a class="nav-link" asp-controller="Pago" asp-action="Buscar">Pagos</a>
+                                        <a class="nav-link @Activo("Pago")" asp-controller="Pago" asp-action="Buscar">Pagos</a>
                                     }
                                 </li>
-                                <li class="nav-item dropdown">
-                                    <a class="nav-link dropdown-toggle"
-                                       href="#"
-                                       id="menuReportes"
-                                       role="button"
-                                       data-bs-toggle="dropdown"
-                                       aria-expanded="false">
-                                        Reportes
-                                    </a>
+                                @if (User.IsInRole(Roles.Administrador))
+                                {
+                                    <li class="nav-item dropdown">
+                                        <a class="nav-link dropdown-toggle @Activo("Reporte")"
+                                           href="#"
+                                           id="menuReportes"
+                                           role="button"
+                                           data-bs-toggle="dropdown"
+                                           aria-expanded="false">
+                                            Reportes
+                                        </a>
 
-                                    <ul class="dropdown-menu" aria-labelledby="menuReportes">
-                                        <li>
-                                            <a class="dropdown-item"
-                                               asp-controller="Reporte"
-                                               asp-action="Index">
-                                                Reporte de reservas
-                                            </a>
-                                        </li>
-
-                                        <li>
-                                            <a class="dropdown-item"
-                                               asp-controller="Reporte"
-                                               asp-action="Ingresos">
-                                                Reporte de ingresos
-                                            </a>
-                                        </li>
-
-                                        <li>
-                                            <a class="dropdown-item"
-                                               asp-controller="Reporte"
-                                               asp-action="Habitaciones">
-                                                Reporte de habitaciones
-                                            </a>
-                                        </li>
-                                    </ul>
-                                </li>
+                                        <ul class="dropdown-menu shadow-sm border-0" aria-labelledby="menuReportes">
+                                            <li><a class="dropdown-item" asp-controller="Reporte" asp-action="Dashboard">Dashboard</a></li>
+                                            <li><a class="dropdown-item" asp-controller="Reporte" asp-action="Index">Reporte de reservas</a></li>
+                                            <li><a class="dropdown-item" asp-controller="Reporte" asp-action="Ingresos">Reporte de ingresos</a></li>
+                                            <li><a class="dropdown-item" asp-controller="Reporte" asp-action="PagosPendientes">Reporte de pagos pendientes</a></li>
+                                            <li><a class="dropdown-item" asp-controller="Reporte" asp-action="Habitaciones">Reporte de habitaciones</a></li>
+                                        </ul>
+                                    </li>
+                                }
                             }
 
                             @if (User.IsInRole(Roles.Cliente))
                             {
                                 <li class="nav-item">
-                                    <a class="nav-link" asp-controller="Reserva" asp-action="ObtenerHabitaciones">Habitaciones disponibles</a>
+                                    <a class="nav-link @Activo("Reserva", "ObtenerHabitaciones")" asp-controller="Reserva" asp-action="ObtenerHabitaciones">Habitaciones disponibles</a>
                                 </li>
                                 <li class="nav-item">
-                                    <a class="nav-link" asp-controller="Reserva" asp-action="MisReservas">Mis reservas</a>
+                                    <a class="nav-link @Activo("Reserva", "MisReservas")" asp-controller="Reserva" asp-action="MisReservas">Mis reservas</a>
                                 </li>
                             }
                         }
@@ -100,14 +108,14 @@
         </nav>
     </header>
 
-    <div class="container">
-        <main role="main" class="pb-4">
+    <div class="container flex-grow-1 py-4 py-lg-5">
+        <main role="main">
             @RenderBody()
         </main>
     </div>
 
-    <footer class="border-top footer text-muted">
-        <div class="container">&copy; @DateTime.Now.Year - Hotel los Patitos</div>
+    <footer class="ht-footer border-top mt-auto">
+        <div class="container py-3 small text-muted">&copy; @DateTime.Now.Year - Hotel los Patitos</div>
     </footer>
 
     <script src="~/lib/jquery/dist/jquery.min.js"></script>

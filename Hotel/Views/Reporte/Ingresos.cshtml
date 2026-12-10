@@ -4,7 +4,7 @@
     ViewData["Title"] = "Reporte de ingresos";
 }
 
-<div class="container mt-4">
+<div class="ht-page">
     <div class="d-flex justify-content-between align-items-center mb-4">
         <h2>Reporte de ingresos</h2>
         <a asp-controller="Reporte" asp-action="Index" class="btn btn-outline-secondary">
@@ -13,7 +13,7 @@
     </div>
 
     <!-- Filtro por fechas -->
-    <div class="card shadow-sm mb-4">
+    <div class="card ht-card shadow-sm mb-4">
         <div class="card-header">
             <h5 class="mb-0">Filtrar ingresos por fecha</h5>
         </div>
@@ -50,7 +50,7 @@
     <!-- Resumen -->
     <div class="row mb-4">
         <div class="col-md-6 mb-3">
-            <div class="card shadow-sm h-100">
+            <div class="card ht-card ht-stat shadow-sm h-100">
                 <div class="card-body">
                     <h6 class="text-muted">Cantidad de pagos</h6>
                     <h3 class="mb-0">@Model.CantidadPagos</h3>
@@ -59,7 +59,7 @@
         </div>
 
         <div class="col-md-6 mb-3">
-            <div class="card shadow-sm h-100">
+            <div class="card ht-card ht-stat shadow-sm h-100">
                 <div class="card-body">
                     <h6 class="text-muted">Total de ingresos</h6>
                     <h3 class="mb-0 text-success">@Model.TotalIngresos.ToString("C")</h3>
@@ -69,7 +69,7 @@
     </div>
 
     <!-- Tabla de ingresos -->
-    <div class="card shadow-sm">
+    <div class="card ht-card shadow-sm">
         <div class="card-header">
             <h5 class="mb-0">Detalle de pagos aplicados</h5>
         </div>
@@ -77,6 +77,19 @@
         <div class="card-body">
             @if (Model.Ingresos.Any())
             {
+                <div class="d-flex gap-2 mb-3">
+                    <a asp-action="ExportarIngresos"
+                       asp-route-fechaInicio="@Model.FechaInicio.ToString("yyyy-MM-dd")"
+                       asp-route-fechaFin="@Model.FechaFin.ToString("yyyy-MM-dd")"
+                       asp-route-formato="pdf"
+                       class="btn btn-outline-danger btn-sm">Exportar a PDF</a>
+
+                    <a asp-action="ExportarIngresos"
+                       asp-route-fechaInicio="@Model.FechaInicio.ToString("yyyy-MM-dd")"
+                       asp-route-fechaFin="@Model.FechaFin.ToString("yyyy-MM-dd")"
+                       asp-route-formato="excel"
+                       class="btn btn-outline-success btn-sm">Exportar a Excel</a>
+                </div>
                 <div class="table-responsive">
                     <table class="table table-striped table-hover align-middle">
                         <thead class="table-dark">

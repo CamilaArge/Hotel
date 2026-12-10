@@ -13,14 +13,12 @@
 
                 <p class="text-muted">
                     La reserva quedará como <strong>Cancelada</strong> y la habitación volverá a estar disponible en esas fechas.
-                    La reserva no se borra: se conserva en el historial.
                 </p>
 
                 @if (Model.TotalPagado > 0)
                 {
                     <div class="alert alert-warning">
                         Esta reserva tiene <strong>@Model.TotalPagado.Colones()</strong> en pagos aplicados.
-                        Los pagos se conservan; un administrador debe anularlos o gestionar el reembolso según la política del hotel.
                     </div>
                 }
 

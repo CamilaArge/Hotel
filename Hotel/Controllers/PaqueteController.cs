@@ -1,42 +1,66 @@
-﻿using Hotel.Data;
+using Hotel.Data;
 using Hotel.Data.Entidades;
 using Hotel.Models;
+using Hotel.Services;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 
 namespace Hotel.Controllers
 {
-    [Authorize(Roles = Roles.Personal)]
+    [Authorize]
     public class PaqueteController : Controller
     {
         private readonly HotelContext _contexto;
+        private readonly FechaService _fechaService;
 
-        public PaqueteController(HotelContext contexto)
+        public PaqueteController(HotelContext contexto, FechaService fechaService)
         {
             _contexto = contexto;
+            _fechaService = fechaService;
         }
 
-        // GET: Paquete
         public async Task<IActionResult> Index()
         {
-            var paquetes = await _contexto.Paquetes
-                .AsNoTracking()
+            IQueryable<PaqueteEntidad> consulta = _contexto.Paquetes.AsNoTracking();
+
+            if (!User.IsInRole(Roles.Administrador) && !User.IsInRole(Roles.Recepcionista))
+            {
+                DateTime hoy = _fechaService.ObtenerFechaActual().Date;
+                consulta = consulta.Where(p => p.Activo && p.FechaFin >= hoy);
+            }
+
+            var paquetes = await consulta
                 .OrderBy(p => p.Nombre)
                 .ToListAsync();
+
+            var servicios = await (
+                from ps in _contexto.PaqueteServicios.AsNoTracking()
+                join s in _contexto.Servicios on ps.IdServicio equals s.IdServicio
+                orderby s.Nombre
+                select new { ps.IdPaquete, s.Nombre }
+            ).ToListAsync();
+
+            ViewBag.Servicios = servicios
+                .GroupBy(x => x.IdPaquete)
+                .ToDictionary(g => g.Key, g => string.Join(", ", g.Select(x => x.Nombre)));
 
             return View(paquetes);
         }
 
-        // GET: Paquete/Crear
-        public IActionResult Crear()
+        [Authorize(Roles = Roles.Administrador)]
+        public async Task<IActionResult> Crear()
         {
-            return View(new PaqueteViewModel());
+            var model = new PaqueteViewModel();
+
+            await CargarServicios(model);
+
+            return View(model);
         }
 
-        // POST: Paquete/Crear
         [HttpPost]
         [ValidateAntiForgeryToken]
+        [Authorize(Roles = Roles.Administrador)]
         public async Task<IActionResult> Crear(PaqueteViewModel model)
         {
             if (model.FechaFin < model.FechaInicio)
@@ -48,6 +72,7 @@ namespace Hotel.Controllers
 
             if (!ModelState.IsValid)
             {
+                await CargarServicios(model);
                 return View(model);
             }
 
@@ -65,12 +90,14 @@ namespace Hotel.Controllers
 
             await _contexto.SaveChangesAsync();
 
+            await GuardarServicios(paquete.IdPaquete, model.ServiciosSeleccionados);
+
             TempData["Mensaje"] = "El paquete se registró correctamente.";
 
             return RedirectToAction(nameof(Index));
         }
 
-        // GET: Paquete/Editar/5
+        [Authorize(Roles = Roles.Administrador)]
         public async Task<IActionResult> Editar(int id)
         {
             var paquete = await _contexto.Paquetes
@@ -90,15 +117,22 @@ namespace Hotel.Controllers
                 Precio = paquete.Precio,
                 FechaInicio = paquete.FechaInicio,
                 FechaFin = paquete.FechaFin,
-                Activo = paquete.Activo
+                Activo = paquete.Activo,
+                ServiciosSeleccionados = await _contexto.PaqueteServicios
+                    .AsNoTracking()
+                    .Where(ps => ps.IdPaquete == id)
+                    .Select(ps => ps.IdServicio)
+                    .ToListAsync()
             };
+
+            await CargarServicios(model);
 
             return View(model);
         }
 
-        // POST: Paquete/Editar
         [HttpPost]
         [ValidateAntiForgeryToken]
+        [Authorize(Roles = Roles.Administrador)]
         public async Task<IActionResult> Editar(PaqueteViewModel model)
         {
             if (model.FechaFin < model.FechaInicio)
@@ -110,6 +144,7 @@ namespace Hotel.Controllers
 
             if (!ModelState.IsValid)
             {
+                await CargarServicios(model);
                 return View(model);
             }
 
@@ -130,14 +165,16 @@ namespace Hotel.Controllers
 
             await _contexto.SaveChangesAsync();
 
+            await GuardarServicios(paquete.IdPaquete, model.ServiciosSeleccionados);
+
             TempData["Mensaje"] = "El paquete se actualizó correctamente.";
 
             return RedirectToAction(nameof(Index));
         }
 
-        // POST: Paquete/CambiarEstado/5
         [HttpPost]
         [ValidateAntiForgeryToken]
+        [Authorize(Roles = Roles.Administrador)]
         public async Task<IActionResult> CambiarEstado(int id)
         {
             var paquete = await _contexto.Paquetes
@@ -157,6 +194,42 @@ namespace Hotel.Controllers
                 : "El paquete fue desactivado correctamente.";
 
             return RedirectToAction(nameof(Index));
+        }
+
+        private async Task CargarServicios(PaqueteViewModel model)
+        {
+            model.ServiciosDisponibles = await _contexto.Servicios
+                .AsNoTracking()
+                .OrderBy(s => s.Nombre)
+                .ToListAsync();
+        }
+
+        private async Task GuardarServicios(int idPaquete, List<int> seleccionados)
+        {
+            var actuales = await _contexto.PaqueteServicios
+                .Where(ps => ps.IdPaquete == idPaquete)
+                .ToListAsync();
+
+            var validos = await _contexto.Servicios
+                .Where(s => seleccionados.Contains(s.IdServicio))
+                .Select(s => s.IdServicio)
+                .ToListAsync();
+
+            foreach (var actual in actuales.Where(a => !validos.Contains(a.IdServicio)))
+            {
+                _contexto.PaqueteServicios.Remove(actual);
+            }
+
+            foreach (int idServicio in validos.Where(id => !actuales.Any(a => a.IdServicio == id)))
+            {
+                _contexto.PaqueteServicios.Add(new PaqueteServicioEntidad
+                {
+                    IdPaquete = idPaquete,
+                    IdServicio = idServicio
+                });
+            }
+
+            await _contexto.SaveChangesAsync();
         }
     }
 }

@@ -29,7 +29,11 @@
     <dd class="col-sm-8">@Model.PrecioPorNoche.Colones()</dd>
 
     <dt class="col-sm-4">@Html.DisplayNameFor(m => m.EstadoOperativo)</dt>
-    <dd class="col-sm-8"><partial name="_EstadoBadge" model="Model.EstadoOperativo" /></dd>
+    <dd class="col-sm-8">
+        <span class="@(Model.EstadoOperativo == EstadosHabitacion.Disponible ? "text-success" : Model.EstadoOperativo == EstadosHabitacion.Ocupada ? "text-primary" : "text-secondary")">
+            @Model.EstadoOperativo
+        </span>
+    </dd>
 
     <dt class="col-sm-4">@Html.DisplayNameFor(m => m.FechaRegistro)</dt>
     <dd class="col-sm-8">@Model.FechaRegistro.ToString("dd/MM/yyyy HH:mm")</dd>

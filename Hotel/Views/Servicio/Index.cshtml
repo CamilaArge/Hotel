@@ -1,0 +1,82 @@
+@model IEnumerable<Hotel.Data.Entidades.ServicioEntidad>
+
+@{
+    ViewData["Title"] = "Servicios";
+}
+
+<div class="ht-page">
+
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <div>
+            <h2>Servicios</h2>
+            <p class="text-muted">Servicios que pueden incluirse en los paquetes.</p>
+        </div>
+
+        <a asp-action="Crear" class="btn btn-success">
+            Nuevo servicio
+        </a>
+    </div>
+
+    @if (TempData["Mensaje"] != null)
+    {
+        <div class="alert alert-info alert-dismissible fade show">
+            @TempData["Mensaje"]
+            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+        </div>
+    }
+
+    <div class="card ht-card shadow-sm">
+        <div class="card-body">
+            <div class="table-responsive">
+                <table class="table table-hover align-middle">
+                    <thead>
+                        <tr>
+                            <th>Nombre</th>
+                            <th>Descripción</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @if (Model.Any())
+                        {
+                            foreach (var servicio in Model)
+                            {
+                                <tr>
+                                    <td>@servicio.Nombre</td>
+                                    <td>@servicio.Descripcion</td>
+                                    <td>
+                                        <div class="d-flex gap-2">
+                                            <a asp-action="Editar"
+                                               asp-route-id="@servicio.IdServicio"
+                                               class="btn btn-sm btn-primary">
+                                                Editar
+                                            </a>
+
+                                            <form asp-action="Eliminar"
+                                                  asp-route-id="@servicio.IdServicio"
+                                                  method="post"
+                                                  onsubmit="return confirm('¿Está seguro de eliminar este servicio?');">
+                                                @Html.AntiForgeryToken()
+                                                <button type="submit" class="btn btn-sm btn-danger">
+                                                    Eliminar
+                                                </button>
+                                            </form>
+                                        </div>
+                                    </td>
+                                </tr>
+                            }
+                        }
+                        else
+                        {
+                            <tr>
+                                <td colspan="3" class="text-center text-muted py-4">
+                                    No hay servicios registrados.
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</div>
