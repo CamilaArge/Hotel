@@ -7,12 +7,12 @@
       "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
       "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\views\\servicio\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
@@ -363,235 +363,15 @@
       "DocumentGroups": [
         {
           "DockedWidth": 386,
-          "SelectedChildIndex": 57,
+          "SelectedChildIndex": 2,
           "Children": [
-            {
-              "$type": "Bookmark",
-              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
-            },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
             },
             {
               "$type": "Bookmark",
-              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:12:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:13:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:133:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:134:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:135:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:136:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:137:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:138:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:14:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{809f6ff3-8092-454a-8003-6d4091f9b5bb}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:1:0:{809f6ff3-8092-454a-8003-6d4091f9b5bb}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:128:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:134:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:11:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:140:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:137:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:138:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:139:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:140:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:141:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:142:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:143:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:144:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:145:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:146:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:147:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:148:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:151:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:149:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:150:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:136:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:152:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:153:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:154:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:155:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:156:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:159:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:133:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
-            },
-            {
-              "$type": "Bookmark",
               "Name": "ST:131:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:132:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:135:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{ca8cc5c7-0231-406a-95cd-aa5ed6ac0190}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
             },
             {
               "$type": "Document",
@@ -601,14 +381,14 @@
               "RelativeDocumentMoniker": "Hotel\\wwwroot\\css\\site.css",
               "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\wwwroot\\css\\site.css",
               "RelativeToolTip": "Hotel\\wwwroot\\css\\site.css",
-              "ViewState": "AgIAAFUAAAAAAAAAAAAuwGkAAAAVAAAAAAAAAA==",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAuwGsAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
               "WhenOpened": "2026-12-11T02:23:27.854Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
               "Title": "site.js",
               "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\wwwroot\\js\\site.js",
               "RelativeDocumentMoniker": "Hotel\\wwwroot\\js\\site.js",
@@ -629,8 +409,7 @@
               "RelativeToolTip": "Hotel\\Views\\Servicio\\Index.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-11T02:20:03.223Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-11T02:20:03.223Z"
             },
             {
               "$type": "Document",
@@ -642,8 +421,7 @@
               "RelativeToolTip": "Hotel\\Views\\Paquete\\Index.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAPAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-11T02:17:25.446Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-11T02:17:25.446Z"
             },
             {
               "$type": "Document",
@@ -655,12 +433,11 @@
               "RelativeToolTip": "Hotel\\Views\\Reserva\\Index.cshtml",
               "ViewState": "AgIAAAkAAAAAAAAAAAAAwBIAAABAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-23T02:17:07.147Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-23T02:17:07.147Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Home\\Index.cshtml",
               "RelativeDocumentMoniker": "Hotel\\Views\\Home\\Index.cshtml",
@@ -668,8 +445,7 @@
               "RelativeToolTip": "Hotel\\Views\\Home\\Index.cshtml",
               "ViewState": "AgIAAHwAAAAAAAAAAAAAACgAAABBAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-10-23T00:57:48.957Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-23T00:57:48.957Z"
             },
             {
               "$type": "Document",
@@ -681,8 +457,7 @@
               "RelativeToolTip": "Hotel\\Views\\Habitacion\\ObtenerHabitaciones.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAALAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-10-23T00:57:13.641Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-23T00:57:13.641Z"
             },
             {
               "$type": "Document",
@@ -694,8 +469,7 @@
               "RelativeToolTip": "Hotel\\Views\\Reporte\\Dashboard.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAHAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-10T00:45:18.752Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-10T00:45:18.752Z"
             },
             {
               "$type": "Document",
@@ -707,8 +481,7 @@
               "RelativeToolTip": "Hotel\\Views\\Pago\\_EstadoPago.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-23T02:16:01.309Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-23T02:16:01.309Z"
             },
             {
               "$type": "Document",
@@ -720,8 +493,7 @@
               "RelativeToolTip": "Hotel\\Views\\Usuario\\Index.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAmAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-10T01:22:58.272Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-10T01:22:58.272Z"
             },
             {
               "$type": "Document",
@@ -733,8 +505,7 @@
               "RelativeToolTip": "Hotel\\Views\\Paquete\\Editar.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-11T02:17:24.006Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-11T02:17:24.006Z"
             },
             {
               "$type": "Document",
@@ -746,8 +517,7 @@
               "RelativeToolTip": "Hotel\\Views\\Paquete\\Crear.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-11T02:17:17.883Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-11T02:17:17.883Z"
             },
             {
               "$type": "Document",
@@ -759,8 +529,7 @@
               "RelativeToolTip": "Hotel\\Views\\Reporte\\Habitaciones.cshtml",
               "ViewState": "AgIAAIsAAAAAAAAAAAAAABYAAAAfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-11T02:15:59.541Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-11T02:15:59.541Z"
             },
             {
               "$type": "Document",
@@ -772,8 +541,7 @@
               "RelativeToolTip": "Hotel\\Views\\Reporte\\PagosPendientes.cshtml",
               "ViewState": "AgIAAG0AAAAAAAAAAAAAABUAAAAoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-11T02:15:37.14Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-11T02:15:37.14Z"
             },
             {
               "$type": "Document",
@@ -785,8 +553,7 @@
               "RelativeToolTip": "Hotel\\Views\\Reporte\\Ingresos.cshtml",
               "ViewState": "AgIAAHwAAAAAAAAAAAAAAH4AAABNAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-11T02:15:04.657Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-11T02:15:04.657Z"
             },
             {
               "$type": "Document",
@@ -798,8 +565,7 @@
               "RelativeToolTip": "Hotel\\Views\\Reporte\\Index.cshtml",
               "ViewState": "AgIAADcAAAAAAAAAAAAAADsAAABCAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-11T02:13:35.158Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-11T02:13:35.158Z"
             },
             {
               "$type": "Document",
@@ -811,8 +577,7 @@
               "RelativeToolTip": "Hotel\\Controllers\\PagoController.cs",
               "ViewState": "AgIAADoAAAAAAAAAAAAAAE4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-10T02:00:13.297Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-10T02:00:13.297Z"
             },
             {
               "$type": "Document",
@@ -824,8 +589,7 @@
               "RelativeToolTip": "Hotel\\Views\\Reserva\\Editar.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABSAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-10-23T00:59:19.271Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-23T00:59:19.271Z"
             },
             {
               "$type": "Document",
@@ -837,8 +601,7 @@
               "RelativeToolTip": "Hotel\\Models\\Formato.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAqwA0AAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-11T01:54:21.074Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-11T01:54:21.074Z"
             },
             {
               "$type": "Document",
@@ -850,8 +613,7 @@
               "RelativeToolTip": "Hotel\\Views\\Habitacion\\_DatosHabitacion.cshtml",
               "ViewState": "AgIAABAAAAAAAAAAAAAAACgAAABJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-10-23T00:54:15.448Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-23T00:54:15.448Z"
             },
             {
               "$type": "Document",
@@ -863,8 +625,7 @@
               "RelativeToolTip": "Hotel\\Views\\Pago\\Anular.cshtml",
               "ViewState": "AgIAAA0AAAAAAAAAAAAAwBYAAAA4AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-23T02:16:02.807Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-23T02:16:02.807Z"
             },
             {
               "$type": "Document",
@@ -876,8 +637,7 @@
               "RelativeToolTip": "Hotel\\Views\\Habitacion\\Editar.cshtml",
               "ViewState": "AgIAADwAAAAAAAAAAAAAAA8AAAA4AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-10-23T00:56:30.242Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-23T00:56:30.242Z"
             },
             {
               "$type": "Document",
@@ -889,8 +649,7 @@
               "RelativeToolTip": "Hotel\\Views\\Habitacion\\AgregarHabitacion.cshtml",
               "ViewState": "AgIAAEAAAAAAAAAAAAAAADoAAAAeAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-10-23T00:55:34.091Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-23T00:55:34.091Z"
             },
             {
               "$type": "Document",
@@ -902,8 +661,7 @@
               "RelativeToolTip": "Hotel\\Views\\Habitacion\\ActualizarEstado.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-23T02:14:27.196Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-23T02:14:27.196Z"
             },
             {
               "$type": "Document",
@@ -915,8 +673,7 @@
               "RelativeToolTip": "Hotel\\Views\\Habitacion\\_SelectTipo.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-23T02:15:24.644Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-23T02:15:24.644Z"
             },
             {
               "$type": "Document",
@@ -928,8 +685,7 @@
               "RelativeToolTip": "Hotel\\Services\\UsuarioHotelService.cs",
               "ViewState": "AgIAABgBAAAAAAAAAAAAABgBAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-11T02:00:46.42Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-11T02:00:46.42Z"
             },
             {
               "$type": "Document",
@@ -941,8 +697,7 @@
               "RelativeToolTip": "Hotel\\Services\\ExportacionService.cs",
               "ViewState": "AgIAAEMAAAAAAAAAAAAAABMAAAA7AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-10T00:45:32.56Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-10T00:45:32.56Z"
             },
             {
               "$type": "Document",
@@ -954,8 +709,7 @@
               "RelativeToolTip": "Hotel\\Pages\\Shared\\_Layout.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAABSAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-11T01:56:12.472Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-11T01:56:12.472Z"
             },
             {
               "$type": "Document",
@@ -967,8 +721,7 @@
               "RelativeToolTip": "Hotel\\Services\\ErroresIdentityEnEspanol.cs",
               "ViewState": "AgIAAAQAAAAAAAAAAAAAAAQAAAADAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-22T02:23:36.806Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-22T02:23:36.806Z"
             },
             {
               "$type": "Document",
@@ -980,8 +733,7 @@
               "RelativeToolTip": "Hotel\\Services\\FechaService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-22T02:23:45.841Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-22T02:23:45.841Z"
             },
             {
               "$type": "Document",
@@ -993,8 +745,7 @@
               "RelativeToolTip": "Hotel\\Pages\\Shared\\_ValidationScriptsPartial.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-10-22T02:23:29.604Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-22T02:23:29.604Z"
             },
             {
               "$type": "Document",
@@ -1006,8 +757,7 @@
               "RelativeToolTip": "Hotel\\Pages\\Privacy.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-10-22T02:23:34.543Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-22T02:23:34.543Z"
             },
             {
               "$type": "Document",
@@ -1019,8 +769,7 @@
               "RelativeToolTip": "Hotel\\Pages\\_ViewStart.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-10-22T02:23:27.201Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-22T02:23:27.201Z"
             },
             {
               "$type": "Document",
@@ -1032,8 +781,7 @@
               "RelativeToolTip": "Hotel\\Pages\\Index.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-10-22T02:23:31.416Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-22T02:23:31.416Z"
             },
             {
               "$type": "Document",
@@ -1045,8 +793,7 @@
               "RelativeToolTip": "Hotel\\Models\\TipoHabitacion.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-17T00:35:28.883Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-17T00:35:28.883Z"
             },
             {
               "$type": "Document",
@@ -1058,8 +805,7 @@
               "RelativeToolTip": "Hotel\\Models\\Reserva.cs",
               "ViewState": "AgIAAEkAAAAAAAAAAAAAACcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-22T02:22:45.367Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-22T02:22:45.367Z"
             },
             {
               "$type": "Document",
@@ -1071,8 +817,7 @@
               "RelativeToolTip": "Hotel\\Pages\\_ViewImports.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-10-22T02:23:25.881Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-22T02:23:25.881Z"
             },
             {
               "$type": "Document",
@@ -1084,8 +829,7 @@
               "RelativeToolTip": "Hotel\\Models\\ReporteDashboardViewModel.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-11T01:55:38.687Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-11T01:55:38.687Z"
             },
             {
               "$type": "Document",
@@ -1097,8 +841,7 @@
               "RelativeToolTip": "Hotel\\Data\\Entidades\\PagoEntidad.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAnAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-23T01:36:42.084Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-23T01:36:42.084Z"
             },
             {
               "$type": "Document",
@@ -1110,8 +853,7 @@
               "RelativeToolTip": "Hotel\\Data\\Entidades\\ServicioEntidad.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-11T01:54:39.185Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-11T01:54:39.185Z"
             },
             {
               "$type": "Document",
@@ -1123,8 +865,7 @@
               "RelativeToolTip": "Hotel\\Data\\Entidades\\UsuarioEntidad.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-11T01:54:37.742Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-11T01:54:37.742Z"
             },
             {
               "$type": "Document",
@@ -1136,8 +877,7 @@
               "RelativeToolTip": "Hotel\\Models\\Pago.cs",
               "ViewState": "AgIAACUAAAAAAAAAAAAAAC4AAAAhAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-23T01:34:58.848Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-23T01:34:58.848Z"
             },
             {
               "$type": "Document",
@@ -1149,8 +889,7 @@
               "RelativeToolTip": "Hotel\\Models\\RegisterViewModel.cs",
               "ViewState": "AgIAAB8AAAAAAAAAAAAAACwAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-22T02:22:43.254Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-22T02:22:43.254Z"
             },
             {
               "$type": "Document",
@@ -1162,8 +901,7 @@
               "RelativeToolTip": "Hotel\\Controllers\\HabitacionController.cs",
               "ViewState": "AgIAANwAAAAAAAAAAAAAACIAAAAHAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-05T02:10:05.507Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-05T02:10:05.507Z"
             },
             {
               "$type": "Document",
@@ -1175,8 +913,7 @@
               "RelativeToolTip": "Hotel\\Controllers\\ReporteController.cs",
               "ViewState": "AgIAAHEBAAAAAAAAAAAowIMBAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-11T01:52:35.872Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-11T01:52:35.872Z"
             },
             {
               "$type": "Document",
@@ -1188,8 +925,7 @@
               "RelativeToolTip": "Hotel\\Controllers\\ReservaController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAApAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-05T01:48:06.676Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-05T01:48:06.676Z"
             },
             {
               "$type": "Document",
@@ -1201,8 +937,7 @@
               "RelativeToolTip": "Hotel\\Models\\Roles.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAPAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-22T02:22:50.474Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-22T02:22:50.474Z"
             },
             {
               "$type": "Document",
@@ -1214,8 +949,7 @@
               "RelativeToolTip": "Hotel\\Services\\HabitacionService.cs",
               "ViewState": "AgIAAJcAAAAAAAAAAAAqwK8AAAA+AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-22T02:23:48.815Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-22T02:23:48.815Z"
             },
             {
               "$type": "Document",
@@ -1227,8 +961,7 @@
               "RelativeToolTip": "Hotel\\appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-11-05T02:02:34.278Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-05T02:02:34.278Z"
             },
             {
               "$type": "Document",
@@ -1240,8 +973,7 @@
               "RelativeToolTip": "Hotel\\Views\\Reserva\\_DetallesParcial.cshtml",
               "ViewState": "AgIAAA8AAAAAAAAAAIBJwCUAAAAkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-10-23T00:57:51.833Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-23T00:57:51.833Z"
             },
             {
               "$type": "Document",
@@ -1253,8 +985,7 @@
               "RelativeToolTip": "Hotel\\Views\\Shared\\_EstadoReserva.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-23T02:17:29.953Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-23T02:17:29.953Z"
             },
             {
               "$type": "Document",
@@ -1266,8 +997,7 @@
               "RelativeToolTip": "Hotel\\Controllers\\HomeController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAxwAQAAAAPAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-17T00:50:43.359Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-17T00:50:43.359Z"
             },
             {
               "$type": "Document",
@@ -1279,8 +1009,7 @@
               "RelativeToolTip": "Hotel\\Views\\Habitacion\\Eliminar.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-10-23T00:57:11.908Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-23T00:57:11.908Z"
             },
             {
               "$type": "Document",
@@ -1292,8 +1021,7 @@
               "RelativeToolTip": "Hotel\\Views\\Reserva\\ObtenerReservas.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-10-23T00:59:35.806Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-23T00:59:35.806Z"
             },
             {
               "$type": "Document",
@@ -1305,8 +1033,7 @@
               "RelativeToolTip": "Hotel\\Views\\Reserva\\ObtenerHabitaciones.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAHkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-10-23T00:59:30.725Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-23T00:59:30.725Z"
             },
             {
               "$type": "Document",
@@ -1318,8 +1045,7 @@
               "RelativeToolTip": "Hotel\\Views\\Reserva\\MisReservas.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-23T02:17:10.887Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-23T02:17:10.887Z"
             },
             {
               "$type": "Document",
@@ -1331,8 +1057,7 @@
               "RelativeToolTip": "Hotel\\Views\\Reserva\\Eliminar.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-10-23T00:59:28.834Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-23T00:59:28.834Z"
             },
             {
               "$type": "Document",
@@ -1344,8 +1069,7 @@
               "RelativeToolTip": "Hotel\\Views\\Reserva\\Detalles.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-10-23T00:58:52.467Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-23T00:58:52.467Z"
             },
             {
               "$type": "Document",
@@ -1357,8 +1081,7 @@
               "RelativeToolTip": "Hotel\\Views\\Reserva\\Cancelar.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAABsAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-23T02:16:57.248Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-23T02:16:57.248Z"
             },
             {
               "$type": "Document",
@@ -1370,8 +1093,7 @@
               "RelativeToolTip": "Hotel\\Views\\Reserva\\AgregarReserva.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAAVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-10-23T00:58:16.142Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-23T00:58:16.142Z"
             },
             {
               "$type": "Document",
@@ -1383,8 +1105,7 @@
               "RelativeToolTip": "Hotel\\Views\\Reserva\\_FormularioReserva.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-23T02:16:39.984Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-23T02:16:39.984Z"
             },
             {
               "$type": "Document",
@@ -1396,8 +1117,7 @@
               "RelativeToolTip": "Hotel\\Views\\Pago\\Reserva.cshtml",
               "ViewState": "AgIAADsAAAAAAAAAAIBJwEkAAABeAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-23T02:16:12.229Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-23T02:16:12.229Z"
             },
             {
               "$type": "Document",
@@ -1409,8 +1129,7 @@
               "RelativeToolTip": "Hotel\\Controllers\\UsuarioController.cs",
               "ViewState": "AgIAAJsAAAAAAAAAAIBJwK8AAAAzAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-10T01:51:28.626Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-10T01:51:28.626Z"
             },
             {
               "$type": "Document",
@@ -1422,8 +1141,7 @@
               "RelativeToolTip": "Hotel\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-23T02:17:55.444Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-23T02:17:55.444Z"
             },
             {
               "$type": "Document",
@@ -1433,8 +1151,7 @@
               "ToolTip": "D:\\Users\\Camila\\Downloads\\Hotel\\Hotel\\Hotel\\Services\\ReservaService.cs",
               "ViewState": "AgIAADMAAAAAAAAAAAAUwDwAAAAHAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-05T01:57:32.038Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-05T01:57:32.038Z"
             },
             {
               "$type": "Document",
@@ -1446,8 +1163,7 @@
               "RelativeToolTip": "Hotel\\Views\\Shared\\_TablaReservas.cshtml",
               "ViewState": "AgIAADEAAAAAAAAAAIBZwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-23T02:17:52.216Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-23T02:17:52.216Z"
             },
             {
               "$type": "Document",
@@ -1459,8 +1175,7 @@
               "RelativeToolTip": "Hotel\\Views\\Shared\\_Mensajes.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-23T02:17:46.526Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-23T02:17:46.526Z"
             },
             {
               "$type": "Document",
@@ -1472,8 +1187,7 @@
               "RelativeToolTip": "Hotel\\Views\\Shared\\_LoginPartial.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-23T02:17:39.328Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-23T02:17:39.328Z"
             },
             {
               "$type": "Document",
@@ -1485,8 +1199,7 @@
               "RelativeToolTip": "Hotel\\Views\\Shared\\_Layout.cshtml",
               "ViewState": "AgIAADgAAAAAAAAAAIBZwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-23T02:17:36.376Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-23T02:17:36.376Z"
             },
             {
               "$type": "Document",
@@ -1498,8 +1211,7 @@
               "RelativeToolTip": "Hotel\\Views\\Pago\\Index.cshtml",
               "ViewState": "AgIAAEQAAAAAAAAAAIBZwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-23T02:16:07.91Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-23T02:16:07.91Z"
             },
             {
               "$type": "Document",
@@ -1511,8 +1223,7 @@
               "RelativeToolTip": "Hotel\\Views\\Pago\\Buscar.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-23T02:16:06.321Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-23T02:16:06.321Z"
             },
             {
               "$type": "Document",
@@ -1524,8 +1235,7 @@
               "RelativeToolTip": "Hotel\\Views\\Habitacion\\Detalles.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-10-23T00:56:27.698Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-23T00:56:27.698Z"
             },
             {
               "$type": "Document",
@@ -1537,8 +1247,7 @@
               "RelativeToolTip": "Hotel\\Services\\ReservaService.cs",
               "ViewState": "AgIAAFgAAAAAAAAAAAAUwG8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-22T02:23:58.075Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-22T02:23:58.075Z"
             },
             {
               "$type": "Document",
@@ -1548,8 +1257,7 @@
               "ToolTip": "D:\\Users\\Camila\\Downloads\\Hotel\\Hotel\\Hotel\\Controllers\\HabitacionController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAPAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-05T02:10:16.437Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-05T02:10:16.437Z"
             },
             {
               "$type": "Document",
@@ -1561,8 +1269,7 @@
               "RelativeToolTip": "Hotel\\Views\\_ViewImports.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-17T00:50:47.311Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-17T00:50:47.311Z"
             },
             {
               "$type": "Document",
@@ -1572,8 +1279,7 @@
               "ToolTip": "D:\\Users\\Camila\\Downloads\\Hotel\\Hotel\\Hotel\\Services\\HabitacionService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAPAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-05T01:56:46.737Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-05T01:56:46.737Z"
             },
             {
               "$type": "Document",
@@ -1585,8 +1291,7 @@
               "RelativeToolTip": "Hotel\\Models\\ErrorViewModel.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAPAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-22T02:22:28.715Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-22T02:22:28.715Z"
             },
             {
               "$type": "Document",
@@ -1598,8 +1303,7 @@
               "RelativeToolTip": "Hotel\\Controllers\\AccountController.cs",
               "ViewState": "AgIAAAIAAAAAAAAAAAD4vwYAAAAPAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-17T00:48:35.557Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-17T00:48:35.557Z"
             },
             {
               "$type": "Document",
@@ -1611,8 +1315,7 @@
               "RelativeToolTip": "Hotel\\Views\\Account\\Register.cshtml",
               "ViewState": "AgIAACEAAAAAAAAAAAAkwCYAAAAxAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-17T00:47:26.108Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-17T00:47:26.108Z"
             },
             {
               "$type": "Document",
@@ -1624,8 +1327,7 @@
               "RelativeToolTip": "Hotel\\Models\\LoginViewModel.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAPAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-22T02:22:40.631Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-22T02:22:40.631Z"
             },
             {
               "$type": "Document",
@@ -1637,8 +1339,7 @@
               "RelativeToolTip": "Hotel\\Views\\Account\\Login.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-17T00:47:24.811Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-17T00:47:24.811Z"
             },
             {
               "$type": "Document",
@@ -1650,8 +1351,7 @@
               "RelativeToolTip": "Hotel\\Views\\Account\\AccessDenied.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-17T00:47:23.336Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-17T00:47:23.336Z"
             },
             {
               "$type": "Document",
@@ -1663,8 +1363,7 @@
               "RelativeToolTip": "Hotel\\Data\\Entidades\\ReservaEntidad.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAqwAgAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-22T02:22:12.541Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-22T02:22:12.541Z"
             },
             {
               "$type": "Document",
@@ -1676,8 +1375,7 @@
               "RelativeToolTip": "Hotel\\Data\\HotelContext.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-22T02:22:18.497Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-22T02:22:18.497Z"
             },
             {
               "$type": "Document",
@@ -1689,8 +1387,7 @@
               "RelativeToolTip": "Hotel\\Models\\Habitacion.cs",
               "ViewState": "AgIAADgAAAAAAAAAAAAxwD0AAAAxAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-22T02:22:29.866Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-22T02:22:29.866Z"
             },
             {
               "$type": "Document",
@@ -1702,8 +1399,7 @@
               "RelativeToolTip": "Hotel\\Data\\Entidades\\HabitacionEntidad.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-22T02:21:52.108Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-22T02:21:52.108Z"
             },
             {
               "$type": "Document",
@@ -1715,8 +1411,7 @@
               "RelativeToolTip": "Hotel\\Data\\Entidades\\TipoHabitacionEntidad.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAPAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-17T00:33:14.405Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-17T00:33:14.405Z"
             },
             {
               "$type": "Document",
@@ -1728,47 +1423,14 @@
               "RelativeToolTip": "Hotel\\Services\\TipoHabitacionService.cs",
               "ViewState": "AgIAABoAAAAAAAAAAAAuwDYAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-17T00:35:58.408Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-17T00:35:58.408Z"
             }
           ]
         },
         {
           "DockedWidth": 14,
-          "SelectedChildIndex": 8,
+          "SelectedChildIndex": 0,
           "Children": [
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:5:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:6:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:7:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:4:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:3:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:2:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
-            },
             {
               "$type": "Document",
               "DocumentIndex": 45,
