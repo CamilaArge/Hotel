@@ -56,7 +56,7 @@
                             <td>@item.TipoTexto</td>
                             <td>@item.PrecioPorNoche.Colones()</td>
                             <td>
-                                <span class="@(item.EstadoOperativo == EstadosHabitacion.Disponible ? "text-success" : item.EstadoOperativo == EstadosHabitacion.Ocupada ? "text-primary" : "text-secondary")">
+                                <span class="badge @(item.EstadoOperativo == EstadosHabitacion.Disponible ? "bg-success" : item.EstadoOperativo == EstadosHabitacion.Ocupada ? "bg-primary" : "bg-secondary")">
                                     @item.EstadoOperativo
                                 </span>
                             </td>

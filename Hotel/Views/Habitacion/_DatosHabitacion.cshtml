@@ -30,7 +30,7 @@
 
     <dt class="col-sm-4">@Html.DisplayNameFor(m => m.EstadoOperativo)</dt>
     <dd class="col-sm-8">
-        <span class="@(Model.EstadoOperativo == EstadosHabitacion.Disponible ? "text-success" : Model.EstadoOperativo == EstadosHabitacion.Ocupada ? "text-primary" : "text-secondary")">
+        <span class="badge @(Model.EstadoOperativo == EstadosHabitacion.Disponible ? "bg-success" : Model.EstadoOperativo == EstadosHabitacion.Ocupada ? "bg-primary" : "bg-secondary")">
             @Model.EstadoOperativo
         </span>
     </dd>
