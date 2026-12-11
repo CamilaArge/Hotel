@@ -82,7 +82,10 @@
                         <th>Teléfono</th>
                         <th>Rol</th>
                         <th>Estado</th>
+                        @if (User.IsInRole("Administrador"))
+                          {
                         <th>Acciones</th>
+                          }
                     </tr>
                 </thead>
 
@@ -146,10 +149,7 @@
                                             </form>
                                         </div>
                                     }
-                                    else
-                                    {
-                                        <span class="text-muted">Sin permisos</span>
-                                    }
+                                    
                                 </td>
                             </tr>
                         }
