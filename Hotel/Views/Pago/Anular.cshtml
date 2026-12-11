@@ -20,11 +20,6 @@
                     <dt class="col-sm-4">Registrado por</dt><dd class="col-sm-8">@p.RegistradoPor</dd>
                 </dl>
 
-                <p class="small text-muted">
-                    El pago no se borra: queda en el historial como <strong>Anulado</strong> con el motivo y su usuario,
-                    y el saldo de la reserva se recalcula.
-                </p>
-
                 <form asp-action="Anular" method="post">
                     <input type="hidden" asp-for="IdPago" />
                     <div class="mb-3">

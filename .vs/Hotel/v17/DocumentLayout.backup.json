@@ -3,28 +3,180 @@
   "WorkspaceRootPath": "C:\\Users\\Camila\\source\\repos\\Hotel\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\views\\servicio\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\views\\servicio\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\views\\reserva\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\views\\reserva\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\views\\paquete\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\views\\paquete\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\views\\habitacion\\obtenerhabitaciones.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\views\\habitacion\\obtenerhabitaciones.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\views\\usuario\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\views\\usuario\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\views\\reporte\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\views\\reporte\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\views\\pago\\_estadopago.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\views\\pago\\_estadopago.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\views\\reserva\\_detallesparcial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\views\\reserva\\_detallesparcial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\views\\paquete\\editar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\views\\paquete\\editar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\views\\shared\\_estadoreserva.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\views\\shared\\_estadoreserva.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\views\\paquete\\crear.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\views\\paquete\\crear.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\services\\habitacionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\services\\habitacionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\views\\reporte\\habitaciones.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\views\\reporte\\habitaciones.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\views\\reporte\\pagospendientes.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\views\\reporte\\pagospendientes.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\views\\reporte\\ingresos.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\views\\reporte\\ingresos.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\views\\reporte\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\views\\reporte\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\models\\formato.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\models\\formato.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\views\\pago\\anular.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\views\\pago\\anular.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\views\\reserva\\editar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\views\\reserva\\editar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\controllers\\pagocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\controllers\\pagocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\views\\habitacion\\_datoshabitacion.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\views\\habitacion\\_datoshabitacion.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\views\\habitacion\\editar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\views\\habitacion\\editar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\views\\habitacion\\agregarhabitacion.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\views\\habitacion\\agregarhabitacion.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\views\\habitacion\\actualizarestado.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\views\\habitacion\\actualizarestado.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\views\\habitacion\\_selecttipo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\views\\habitacion\\_selecttipo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\services\\usuariohotelservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\services\\usuariohotelservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\services\\fechaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\services\\fechaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\services\\exportacionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\services\\exportacionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\services\\erroresidentityenespanol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\services\\erroresidentityenespanol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\pages\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\pages\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\pages\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\pages\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\models\\tipohabitacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\models\\tipohabitacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\models\\reserva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\models\\reserva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\models\\reportedashboardviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\models\\reportedashboardviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\models\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\models\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\models\\pago.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\models\\pago.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\data\\entidades\\pagoentidad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\data\\entidades\\pagoentidad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\data\\entidades\\servicioentidad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\data\\entidades\\servicioentidad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\data\\entidades\\usuarioentidad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\data\\entidades\\usuarioentidad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\models\\roles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\models\\roles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\controllers\\reservacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -35,28 +187,32 @@
       "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\hotel.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\controllers\\pagocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\controllers\\pagocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\controllers\\habitacioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\controllers\\habitacioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\controllers\\reportecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\controllers\\reportecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\services\\habitacionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\services\\habitacionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\views\\reserva\\_detallesparcial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\views\\reserva\\_detallesparcial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\views\\shared\\_estadoreserva.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\views\\shared\\_estadoreserva.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\views\\habitacion\\obtenerhabitaciones.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\views\\habitacion\\obtenerhabitaciones.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\views\\habitacion\\actualizarestado.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\views\\habitacion\\actualizarestado.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\views\\habitacion\\_datoshabitacion.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\views\\habitacion\\_datoshabitacion.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\views\\habitacion\\_selecttipo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\views\\habitacion\\_selecttipo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\views\\habitacion\\eliminar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
@@ -75,16 +231,8 @@
       "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\views\\reserva\\misreservas.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\views\\reserva\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\views\\reserva\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\views\\reserva\\eliminar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\views\\reserva\\eliminar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\views\\reserva\\editar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\views\\reserva\\editar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\views\\reserva\\detalles.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
@@ -111,27 +259,7 @@
       "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\controllers\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\views\\usuario\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\views\\usuario\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\views\\habitacion\\editar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\views\\habitacion\\editar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Users\\Camila\\Downloads\\Hotel\\Hotel\\Hotel\\Services\\ReservaService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\services\\exportacionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\services\\exportacionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\views\\reporte\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\views\\reporte\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
@@ -162,36 +290,8 @@
       "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\views\\pago\\buscar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\views\\pago\\anular.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\views\\pago\\anular.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\views\\habitacion\\detalles.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\views\\habitacion\\detalles.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\views\\habitacion\\agregarhabitacion.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\views\\habitacion\\agregarhabitacion.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\services\\erroresidentityenespanol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\services\\erroresidentityenespanol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\models\\pago.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\models\\pago.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\data\\entidades\\pagoentidad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\data\\entidades\\pagoentidad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\models\\tipohabitacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\models\\tipohabitacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\models\\reserva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\models\\reserva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\services\\reservaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -212,10 +312,6 @@
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Users\\Camila\\Downloads\\Hotel\\Hotel\\Hotel\\Controllers\\HabitacionController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\controllers\\habitacioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\controllers\\habitacioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -226,10 +322,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\models\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\models\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\models\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\models\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
@@ -252,14 +344,6 @@
       "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\models\\habitacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\models\\roles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\models\\roles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\services\\fechaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\services\\fechaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\data\\entidades\\habitacionentidad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\data\\entidades\\habitacionentidad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -270,26 +354,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\services\\tipohabitacionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\services\\tipohabitacionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\pages\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\pages\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\pages\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\pages\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|c:\\users\\camila\\source\\repos\\hotel\\hotel\\pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{191CE172-0FB0-4C11-A1D4-726249AF7972}|Hotel\\Hotel.csproj|solutionrelative:hotel\\pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     }
   ],
   "DocumentGroupContainers": [
@@ -299,7 +363,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 386,
-          "SelectedChildIndex": 61,
+          "SelectedChildIndex": 57,
           "Children": [
             {
               "$type": "Bookmark",
@@ -531,46 +595,631 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "_EstadoReserva.cshtml",
-              "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Shared\\_EstadoReserva.cshtml",
-              "RelativeDocumentMoniker": "Hotel\\Views\\Shared\\_EstadoReserva.cshtml",
-              "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Shared\\_EstadoReserva.cshtml",
-              "RelativeToolTip": "Hotel\\Views\\Shared\\_EstadoReserva.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-23T02:17:29.953Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "_DetallesParcial.cshtml",
-              "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Reserva\\_DetallesParcial.cshtml",
-              "RelativeDocumentMoniker": "Hotel\\Views\\Reserva\\_DetallesParcial.cshtml",
-              "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Reserva\\_DetallesParcial.cshtml",
-              "RelativeToolTip": "Hotel\\Views\\Reserva\\_DetallesParcial.cshtml",
-              "ViewState": "AgIAABIAAAAAAAAAAAAAACUAAAAkAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-10-23T00:57:51.833Z",
+              "DocumentIndex": 0,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "Hotel\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "Hotel\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAuwGkAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-12-11T02:23:27.854Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
+              "Title": "site.js",
+              "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\wwwroot\\js\\site.js",
+              "RelativeDocumentMoniker": "Hotel\\wwwroot\\js\\site.js",
+              "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\wwwroot\\js\\site.js",
+              "RelativeToolTip": "Hotel\\wwwroot\\js\\site.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-12-11T02:23:24.398Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Servicio\\Index.cshtml",
+              "RelativeDocumentMoniker": "Hotel\\Views\\Servicio\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Servicio\\Index.cshtml",
+              "RelativeToolTip": "Hotel\\Views\\Servicio\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-11T02:20:03.223Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Paquete\\Index.cshtml",
+              "RelativeDocumentMoniker": "Hotel\\Views\\Paquete\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Paquete\\Index.cshtml",
+              "RelativeToolTip": "Hotel\\Views\\Paquete\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-11T02:17:25.446Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Reserva\\Index.cshtml",
+              "RelativeDocumentMoniker": "Hotel\\Views\\Reserva\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Reserva\\Index.cshtml",
+              "RelativeToolTip": "Hotel\\Views\\Reserva\\Index.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAwBIAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-23T02:17:07.147Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Hotel\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Hotel\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAHwAAAAAAAAAAAAAACgAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-10-23T00:57:48.957Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ObtenerHabitaciones.cshtml",
+              "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Habitacion\\ObtenerHabitaciones.cshtml",
+              "RelativeDocumentMoniker": "Hotel\\Views\\Habitacion\\ObtenerHabitaciones.cshtml",
+              "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Habitacion\\ObtenerHabitaciones.cshtml",
+              "RelativeToolTip": "Hotel\\Views\\Habitacion\\ObtenerHabitaciones.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-10-23T00:57:13.641Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Reporte\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "Hotel\\Views\\Reporte\\Dashboard.cshtml",
+              "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Reporte\\Dashboard.cshtml",
+              "RelativeToolTip": "Hotel\\Views\\Reporte\\Dashboard.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-10T00:45:18.752Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
               "Title": "_EstadoPago.cshtml",
               "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Pago\\_EstadoPago.cshtml",
               "RelativeDocumentMoniker": "Hotel\\Views\\Pago\\_EstadoPago.cshtml",
               "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Pago\\_EstadoPago.cshtml",
               "RelativeToolTip": "Hotel\\Views\\Pago\\_EstadoPago.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAqAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-11-23T02:16:01.309Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Usuario\\Index.cshtml",
+              "RelativeDocumentMoniker": "Hotel\\Views\\Usuario\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Usuario\\Index.cshtml",
+              "RelativeToolTip": "Hotel\\Views\\Usuario\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-10T01:22:58.272Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Editar.cshtml",
+              "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Paquete\\Editar.cshtml",
+              "RelativeDocumentMoniker": "Hotel\\Views\\Paquete\\Editar.cshtml",
+              "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Paquete\\Editar.cshtml",
+              "RelativeToolTip": "Hotel\\Views\\Paquete\\Editar.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-11T02:17:24.006Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Crear.cshtml",
+              "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Paquete\\Crear.cshtml",
+              "RelativeDocumentMoniker": "Hotel\\Views\\Paquete\\Crear.cshtml",
+              "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Paquete\\Crear.cshtml",
+              "RelativeToolTip": "Hotel\\Views\\Paquete\\Crear.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-11T02:17:17.883Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Habitaciones.cshtml",
+              "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Reporte\\Habitaciones.cshtml",
+              "RelativeDocumentMoniker": "Hotel\\Views\\Reporte\\Habitaciones.cshtml",
+              "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Reporte\\Habitaciones.cshtml",
+              "RelativeToolTip": "Hotel\\Views\\Reporte\\Habitaciones.cshtml",
+              "ViewState": "AgIAAIsAAAAAAAAAAAAAABYAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-11T02:15:59.541Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "PagosPendientes.cshtml",
+              "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Reporte\\PagosPendientes.cshtml",
+              "RelativeDocumentMoniker": "Hotel\\Views\\Reporte\\PagosPendientes.cshtml",
+              "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Reporte\\PagosPendientes.cshtml",
+              "RelativeToolTip": "Hotel\\Views\\Reporte\\PagosPendientes.cshtml",
+              "ViewState": "AgIAAG0AAAAAAAAAAAAAABUAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-11T02:15:37.14Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Ingresos.cshtml",
+              "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Reporte\\Ingresos.cshtml",
+              "RelativeDocumentMoniker": "Hotel\\Views\\Reporte\\Ingresos.cshtml",
+              "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Reporte\\Ingresos.cshtml",
+              "RelativeToolTip": "Hotel\\Views\\Reporte\\Ingresos.cshtml",
+              "ViewState": "AgIAAHwAAAAAAAAAAAAAAH4AAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-11T02:15:04.657Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Reporte\\Index.cshtml",
+              "RelativeDocumentMoniker": "Hotel\\Views\\Reporte\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Reporte\\Index.cshtml",
+              "RelativeToolTip": "Hotel\\Views\\Reporte\\Index.cshtml",
+              "ViewState": "AgIAADcAAAAAAAAAAAAAADsAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-11T02:13:35.158Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "PagoController.cs",
+              "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Controllers\\PagoController.cs",
+              "RelativeDocumentMoniker": "Hotel\\Controllers\\PagoController.cs",
+              "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Controllers\\PagoController.cs",
+              "RelativeToolTip": "Hotel\\Controllers\\PagoController.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAAAE4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T02:00:13.297Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Editar.cshtml",
+              "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Reserva\\Editar.cshtml",
+              "RelativeDocumentMoniker": "Hotel\\Views\\Reserva\\Editar.cshtml",
+              "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Reserva\\Editar.cshtml",
+              "RelativeToolTip": "Hotel\\Views\\Reserva\\Editar.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-10-23T00:59:19.271Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Formato.cs",
+              "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Models\\Formato.cs",
+              "RelativeDocumentMoniker": "Hotel\\Models\\Formato.cs",
+              "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Models\\Formato.cs",
+              "RelativeToolTip": "Hotel\\Models\\Formato.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T01:54:21.074Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "_DatosHabitacion.cshtml",
+              "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Habitacion\\_DatosHabitacion.cshtml",
+              "RelativeDocumentMoniker": "Hotel\\Views\\Habitacion\\_DatosHabitacion.cshtml",
+              "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Habitacion\\_DatosHabitacion.cshtml",
+              "RelativeToolTip": "Hotel\\Views\\Habitacion\\_DatosHabitacion.cshtml",
+              "ViewState": "AgIAABAAAAAAAAAAAAAAACgAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-10-23T00:54:15.448Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Anular.cshtml",
+              "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Pago\\Anular.cshtml",
+              "RelativeDocumentMoniker": "Hotel\\Views\\Pago\\Anular.cshtml",
+              "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Pago\\Anular.cshtml",
+              "RelativeToolTip": "Hotel\\Views\\Pago\\Anular.cshtml",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAAwBYAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-23T02:16:02.807Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Editar.cshtml",
+              "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Habitacion\\Editar.cshtml",
+              "RelativeDocumentMoniker": "Hotel\\Views\\Habitacion\\Editar.cshtml",
+              "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Habitacion\\Editar.cshtml",
+              "RelativeToolTip": "Hotel\\Views\\Habitacion\\Editar.cshtml",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAAA8AAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-10-23T00:56:30.242Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AgregarHabitacion.cshtml",
+              "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Habitacion\\AgregarHabitacion.cshtml",
+              "RelativeDocumentMoniker": "Hotel\\Views\\Habitacion\\AgregarHabitacion.cshtml",
+              "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Habitacion\\AgregarHabitacion.cshtml",
+              "RelativeToolTip": "Hotel\\Views\\Habitacion\\AgregarHabitacion.cshtml",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAAADoAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-10-23T00:55:34.091Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ActualizarEstado.cshtml",
+              "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Habitacion\\ActualizarEstado.cshtml",
+              "RelativeDocumentMoniker": "Hotel\\Views\\Habitacion\\ActualizarEstado.cshtml",
+              "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Habitacion\\ActualizarEstado.cshtml",
+              "RelativeToolTip": "Hotel\\Views\\Habitacion\\ActualizarEstado.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-23T02:14:27.196Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "_SelectTipo.cshtml",
+              "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Habitacion\\_SelectTipo.cshtml",
+              "RelativeDocumentMoniker": "Hotel\\Views\\Habitacion\\_SelectTipo.cshtml",
+              "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Habitacion\\_SelectTipo.cshtml",
+              "RelativeToolTip": "Hotel\\Views\\Habitacion\\_SelectTipo.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-23T02:15:24.644Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "UsuarioHotelService.cs",
+              "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Services\\UsuarioHotelService.cs",
+              "RelativeDocumentMoniker": "Hotel\\Services\\UsuarioHotelService.cs",
+              "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Services\\UsuarioHotelService.cs",
+              "RelativeToolTip": "Hotel\\Services\\UsuarioHotelService.cs",
+              "ViewState": "AgIAABgBAAAAAAAAAAAAABgBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T02:00:46.42Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ExportacionService.cs",
+              "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Services\\ExportacionService.cs",
+              "RelativeDocumentMoniker": "Hotel\\Services\\ExportacionService.cs",
+              "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Services\\ExportacionService.cs",
+              "RelativeToolTip": "Hotel\\Services\\ExportacionService.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAAABMAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T00:45:32.56Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Hotel\\Pages\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Hotel\\Pages\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-11T01:56:12.472Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ErroresIdentityEnEspanol.cs",
+              "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Services\\ErroresIdentityEnEspanol.cs",
+              "RelativeDocumentMoniker": "Hotel\\Services\\ErroresIdentityEnEspanol.cs",
+              "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Services\\ErroresIdentityEnEspanol.cs",
+              "RelativeToolTip": "Hotel\\Services\\ErroresIdentityEnEspanol.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAAAQAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-22T02:23:36.806Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "FechaService.cs",
+              "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Services\\FechaService.cs",
+              "RelativeDocumentMoniker": "Hotel\\Services\\FechaService.cs",
+              "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Services\\FechaService.cs",
+              "RelativeToolTip": "Hotel\\Services\\FechaService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-22T02:23:45.841Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Pages\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "Hotel\\Pages\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Pages\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "Hotel\\Pages\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-10-22T02:23:29.604Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Pages\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "Hotel\\Pages\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Pages\\Privacy.cshtml",
+              "RelativeToolTip": "Hotel\\Pages\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-10-22T02:23:34.543Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Pages\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Hotel\\Pages\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Pages\\_ViewStart.cshtml",
+              "RelativeToolTip": "Hotel\\Pages\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-10-22T02:23:27.201Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "Hotel\\Pages\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Pages\\Index.cshtml",
+              "RelativeToolTip": "Hotel\\Pages\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-10-22T02:23:31.416Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "TipoHabitacion.cs",
+              "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Models\\TipoHabitacion.cs",
+              "RelativeDocumentMoniker": "Hotel\\Models\\TipoHabitacion.cs",
+              "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Models\\TipoHabitacion.cs",
+              "RelativeToolTip": "Hotel\\Models\\TipoHabitacion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T00:35:28.883Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Reserva.cs",
+              "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Models\\Reserva.cs",
+              "RelativeDocumentMoniker": "Hotel\\Models\\Reserva.cs",
+              "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Models\\Reserva.cs",
+              "RelativeToolTip": "Hotel\\Models\\Reserva.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAAACcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-22T02:22:45.367Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Pages\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Hotel\\Pages\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Pages\\_ViewImports.cshtml",
+              "RelativeToolTip": "Hotel\\Pages\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-10-22T02:23:25.881Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "ReporteDashboardViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Models\\ReporteDashboardViewModel.cs",
+              "RelativeDocumentMoniker": "Hotel\\Models\\ReporteDashboardViewModel.cs",
+              "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Models\\ReporteDashboardViewModel.cs",
+              "RelativeToolTip": "Hotel\\Models\\ReporteDashboardViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T01:55:38.687Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "PagoEntidad.cs",
+              "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Data\\Entidades\\PagoEntidad.cs",
+              "RelativeDocumentMoniker": "Hotel\\Data\\Entidades\\PagoEntidad.cs",
+              "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Data\\Entidades\\PagoEntidad.cs",
+              "RelativeToolTip": "Hotel\\Data\\Entidades\\PagoEntidad.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T01:36:42.084Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "ServicioEntidad.cs",
+              "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Data\\Entidades\\ServicioEntidad.cs",
+              "RelativeDocumentMoniker": "Hotel\\Data\\Entidades\\ServicioEntidad.cs",
+              "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Data\\Entidades\\ServicioEntidad.cs",
+              "RelativeToolTip": "Hotel\\Data\\Entidades\\ServicioEntidad.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T01:54:39.185Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "UsuarioEntidad.cs",
+              "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Data\\Entidades\\UsuarioEntidad.cs",
+              "RelativeDocumentMoniker": "Hotel\\Data\\Entidades\\UsuarioEntidad.cs",
+              "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Data\\Entidades\\UsuarioEntidad.cs",
+              "RelativeToolTip": "Hotel\\Data\\Entidades\\UsuarioEntidad.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T01:54:37.742Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Pago.cs",
+              "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Models\\Pago.cs",
+              "RelativeDocumentMoniker": "Hotel\\Models\\Pago.cs",
+              "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Models\\Pago.cs",
+              "RelativeToolTip": "Hotel\\Models\\Pago.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAAAC4AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T01:34:58.848Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "RegisterViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Models\\RegisterViewModel.cs",
+              "RelativeDocumentMoniker": "Hotel\\Models\\RegisterViewModel.cs",
+              "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Models\\RegisterViewModel.cs",
+              "RelativeToolTip": "Hotel\\Models\\RegisterViewModel.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAAACwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-22T02:22:43.254Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "HabitacionController.cs",
+              "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Controllers\\HabitacionController.cs",
+              "RelativeDocumentMoniker": "Hotel\\Controllers\\HabitacionController.cs",
+              "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Controllers\\HabitacionController.cs",
+              "RelativeToolTip": "Hotel\\Controllers\\HabitacionController.cs",
+              "ViewState": "AgIAANwAAAAAAAAAAAAAACIAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-05T02:10:05.507Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "ReporteController.cs",
+              "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Controllers\\ReporteController.cs",
+              "RelativeDocumentMoniker": "Hotel\\Controllers\\ReporteController.cs",
+              "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Controllers\\ReporteController.cs",
+              "RelativeToolTip": "Hotel\\Controllers\\ReporteController.cs",
+              "ViewState": "AgIAAHEBAAAAAAAAAAAowIMBAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T01:52:35.872Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "ReservaController.cs",
+              "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Controllers\\ReservaController.cs",
+              "RelativeDocumentMoniker": "Hotel\\Controllers\\ReservaController.cs",
+              "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Controllers\\ReservaController.cs",
+              "RelativeToolTip": "Hotel\\Controllers\\ReservaController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-05T01:48:06.676Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Roles.cs",
+              "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Models\\Roles.cs",
+              "RelativeDocumentMoniker": "Hotel\\Models\\Roles.cs",
+              "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Models\\Roles.cs",
+              "RelativeToolTip": "Hotel\\Models\\Roles.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-22T02:22:50.474Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "HabitacionService.cs",
+              "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Services\\HabitacionService.cs",
+              "RelativeDocumentMoniker": "Hotel\\Services\\HabitacionService.cs",
+              "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Services\\HabitacionService.cs",
+              "RelativeToolTip": "Hotel\\Services\\HabitacionService.cs",
+              "ViewState": "AgIAAJcAAAAAAAAAAAAqwK8AAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-22T02:23:48.815Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
               "Title": "appsettings.json",
               "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\appsettings.json",
               "RelativeDocumentMoniker": "Hotel\\appsettings.json",
@@ -583,106 +1232,46 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Program.cs",
-              "RelativeDocumentMoniker": "Hotel\\Program.cs",
-              "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Program.cs",
-              "RelativeToolTip": "Hotel\\Program.cs",
-              "ViewState": "AgIAAEcAAAAAAAAAAAAIwAwAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-05T02:18:53.529Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "HabitacionService.cs",
-              "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Services\\HabitacionService.cs",
-              "RelativeDocumentMoniker": "Hotel\\Services\\HabitacionService.cs",
-              "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Services\\HabitacionService.cs",
-              "RelativeToolTip": "Hotel\\Services\\HabitacionService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAABNAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-22T02:23:48.815Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "ReservaController.cs",
-              "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Controllers\\ReservaController.cs",
-              "RelativeDocumentMoniker": "Hotel\\Controllers\\ReservaController.cs",
-              "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Controllers\\ReservaController.cs",
-              "RelativeToolTip": "Hotel\\Controllers\\ReservaController.cs",
-              "ViewState": "AgIAACAAAAAAAAAAAAAiwGAAAAA5AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-05T01:48:06.676Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "ObtenerHabitaciones.cshtml",
-              "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Habitacion\\ObtenerHabitaciones.cshtml",
-              "RelativeDocumentMoniker": "Hotel\\Views\\Habitacion\\ObtenerHabitaciones.cshtml",
-              "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Habitacion\\ObtenerHabitaciones.cshtml",
-              "RelativeToolTip": "Hotel\\Views\\Habitacion\\ObtenerHabitaciones.cshtml",
-              "ViewState": "AgIAACcAAAAAAAAAAAAnwDkAAAAgAAAAAAAAAA==",
+              "DocumentIndex": 50,
+              "Title": "_DetallesParcial.cshtml",
+              "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Reserva\\_DetallesParcial.cshtml",
+              "RelativeDocumentMoniker": "Hotel\\Views\\Reserva\\_DetallesParcial.cshtml",
+              "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Reserva\\_DetallesParcial.cshtml",
+              "RelativeToolTip": "Hotel\\Views\\Reserva\\_DetallesParcial.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAIBJwCUAAAAkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-10-23T00:57:13.641Z"
+              "WhenOpened": "2026-10-23T00:57:51.833Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "PagoController.cs",
-              "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Controllers\\PagoController.cs",
-              "RelativeDocumentMoniker": "Hotel\\Controllers\\PagoController.cs",
-              "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Controllers\\PagoController.cs",
-              "RelativeToolTip": "Hotel\\Controllers\\PagoController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-10T02:00:13.297Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "ActualizarEstado.cshtml",
-              "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Habitacion\\ActualizarEstado.cshtml",
-              "RelativeDocumentMoniker": "Hotel\\Views\\Habitacion\\ActualizarEstado.cshtml",
-              "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Habitacion\\ActualizarEstado.cshtml",
-              "RelativeToolTip": "Hotel\\Views\\Habitacion\\ActualizarEstado.cshtml",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 51,
+              "Title": "_EstadoReserva.cshtml",
+              "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Shared\\_EstadoReserva.cshtml",
+              "RelativeDocumentMoniker": "Hotel\\Views\\Shared\\_EstadoReserva.cshtml",
+              "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Shared\\_EstadoReserva.cshtml",
+              "RelativeToolTip": "Hotel\\Views\\Shared\\_EstadoReserva.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-23T02:14:27.196Z"
+              "WhenOpened": "2026-11-23T02:17:29.953Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 52,
               "Title": "HomeController.cs",
               "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Controllers\\HomeController.cs",
               "RelativeDocumentMoniker": "Hotel\\Controllers\\HomeController.cs",
               "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Controllers\\HomeController.cs",
               "RelativeToolTip": "Hotel\\Controllers\\HomeController.cs",
-              "ViewState": "AgIAAAEAAAAAAAAAAAAAAAQAAAAPAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAxwAQAAAAPAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-17T00:50:43.359Z"
+              "WhenOpened": "2026-11-17T00:50:43.359Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "_DatosHabitacion.cshtml",
-              "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Habitacion\\_DatosHabitacion.cshtml",
-              "RelativeDocumentMoniker": "Hotel\\Views\\Habitacion\\_DatosHabitacion.cshtml",
-              "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Habitacion\\_DatosHabitacion.cshtml",
-              "RelativeToolTip": "Hotel\\Views\\Habitacion\\_DatosHabitacion.cshtml",
-              "ViewState": "AgIAAA0AAAAAAAAAAAAmwCIAAAAPAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-10-23T00:54:15.448Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 53,
               "Title": "Eliminar.cshtml",
               "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Habitacion\\Eliminar.cshtml",
               "RelativeDocumentMoniker": "Hotel\\Views\\Habitacion\\Eliminar.cshtml",
@@ -690,11 +1279,12 @@
               "RelativeToolTip": "Hotel\\Views\\Habitacion\\Eliminar.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-10-23T00:57:11.908Z"
+              "WhenOpened": "2026-10-23T00:57:11.908Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 54,
               "Title": "ObtenerReservas.cshtml",
               "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Reserva\\ObtenerReservas.cshtml",
               "RelativeDocumentMoniker": "Hotel\\Views\\Reserva\\ObtenerReservas.cshtml",
@@ -702,23 +1292,12 @@
               "RelativeToolTip": "Hotel\\Views\\Reserva\\ObtenerReservas.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-10-23T00:59:35.806Z"
+              "WhenOpened": "2026-10-23T00:59:35.806Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "_SelectTipo.cshtml",
-              "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Habitacion\\_SelectTipo.cshtml",
-              "RelativeDocumentMoniker": "Hotel\\Views\\Habitacion\\_SelectTipo.cshtml",
-              "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Habitacion\\_SelectTipo.cshtml",
-              "RelativeToolTip": "Hotel\\Views\\Habitacion\\_SelectTipo.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-23T02:15:24.644Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 55,
               "Title": "ObtenerHabitaciones.cshtml",
               "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Reserva\\ObtenerHabitaciones.cshtml",
               "RelativeDocumentMoniker": "Hotel\\Views\\Reserva\\ObtenerHabitaciones.cshtml",
@@ -726,11 +1305,12 @@
               "RelativeToolTip": "Hotel\\Views\\Reserva\\ObtenerHabitaciones.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAHkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-10-23T00:59:30.725Z"
+              "WhenOpened": "2026-10-23T00:59:30.725Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 56,
               "Title": "MisReservas.cshtml",
               "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Reserva\\MisReservas.cshtml",
               "RelativeDocumentMoniker": "Hotel\\Views\\Reserva\\MisReservas.cshtml",
@@ -738,23 +1318,12 @@
               "RelativeToolTip": "Hotel\\Views\\Reserva\\MisReservas.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-23T02:17:10.887Z"
+              "WhenOpened": "2026-11-23T02:17:10.887Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Reserva\\Index.cshtml",
-              "RelativeDocumentMoniker": "Hotel\\Views\\Reserva\\Index.cshtml",
-              "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Reserva\\Index.cshtml",
-              "RelativeToolTip": "Hotel\\Views\\Reserva\\Index.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-23T02:17:07.147Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 57,
               "Title": "Eliminar.cshtml",
               "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Reserva\\Eliminar.cshtml",
               "RelativeDocumentMoniker": "Hotel\\Views\\Reserva\\Eliminar.cshtml",
@@ -762,23 +1331,12 @@
               "RelativeToolTip": "Hotel\\Views\\Reserva\\Eliminar.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-10-23T00:59:28.834Z"
+              "WhenOpened": "2026-10-23T00:59:28.834Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
-              "Title": "Editar.cshtml",
-              "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Reserva\\Editar.cshtml",
-              "RelativeDocumentMoniker": "Hotel\\Views\\Reserva\\Editar.cshtml",
-              "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Reserva\\Editar.cshtml",
-              "RelativeToolTip": "Hotel\\Views\\Reserva\\Editar.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAB1AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-10-23T00:59:19.271Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 58,
               "Title": "Detalles.cshtml",
               "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Reserva\\Detalles.cshtml",
               "RelativeDocumentMoniker": "Hotel\\Views\\Reserva\\Detalles.cshtml",
@@ -786,11 +1344,12 @@
               "RelativeToolTip": "Hotel\\Views\\Reserva\\Detalles.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-10-23T00:58:52.467Z"
+              "WhenOpened": "2026-10-23T00:58:52.467Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 59,
               "Title": "Cancelar.cshtml",
               "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Reserva\\Cancelar.cshtml",
               "RelativeDocumentMoniker": "Hotel\\Views\\Reserva\\Cancelar.cshtml",
@@ -798,11 +1357,12 @@
               "RelativeToolTip": "Hotel\\Views\\Reserva\\Cancelar.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAABsAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-23T02:16:57.248Z"
+              "WhenOpened": "2026-11-23T02:16:57.248Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 23,
+              "DocumentIndex": 60,
               "Title": "AgregarReserva.cshtml",
               "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Reserva\\AgregarReserva.cshtml",
               "RelativeDocumentMoniker": "Hotel\\Views\\Reserva\\AgregarReserva.cshtml",
@@ -810,11 +1370,12 @@
               "RelativeToolTip": "Hotel\\Views\\Reserva\\AgregarReserva.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAAVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-10-23T00:58:16.142Z"
+              "WhenOpened": "2026-10-23T00:58:16.142Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 61,
               "Title": "_FormularioReserva.cshtml",
               "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Reserva\\_FormularioReserva.cshtml",
               "RelativeDocumentMoniker": "Hotel\\Views\\Reserva\\_FormularioReserva.cshtml",
@@ -822,59 +1383,38 @@
               "RelativeToolTip": "Hotel\\Views\\Reserva\\_FormularioReserva.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-23T02:16:39.984Z"
+              "WhenOpened": "2026-11-23T02:16:39.984Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 25,
+              "DocumentIndex": 62,
               "Title": "Reserva.cshtml",
               "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Pago\\Reserva.cshtml",
               "RelativeDocumentMoniker": "Hotel\\Views\\Pago\\Reserva.cshtml",
               "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Pago\\Reserva.cshtml",
               "RelativeToolTip": "Hotel\\Views\\Pago\\Reserva.cshtml",
-              "ViewState": "AgIAAD4AAAAAAAAAAAAAAEkAAABeAAAAAAAAAA==",
+              "ViewState": "AgIAADsAAAAAAAAAAIBJwEkAAABeAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-23T02:16:12.229Z"
+              "WhenOpened": "2026-11-23T02:16:12.229Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 27,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Home\\Index.cshtml",
-              "RelativeDocumentMoniker": "Hotel\\Views\\Home\\Index.cshtml",
-              "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Home\\Index.cshtml",
-              "RelativeToolTip": "Hotel\\Views\\Home\\Index.cshtml",
-              "ViewState": "AgIAAJIAAAAAAAAAAAAAAKMAAAA3AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-10-23T00:57:48.957Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 28,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Usuario\\Index.cshtml",
-              "RelativeDocumentMoniker": "Hotel\\Views\\Usuario\\Index.cshtml",
-              "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Usuario\\Index.cshtml",
-              "RelativeToolTip": "Hotel\\Views\\Usuario\\Index.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAApAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-10T01:22:58.272Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 26,
+              "DocumentIndex": 63,
               "Title": "UsuarioController.cs",
               "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Controllers\\UsuarioController.cs",
               "RelativeDocumentMoniker": "Hotel\\Controllers\\UsuarioController.cs",
               "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Controllers\\UsuarioController.cs",
               "RelativeToolTip": "Hotel\\Controllers\\UsuarioController.cs",
-              "ViewState": "AgIAAJ4AAAAAAAAAAAAAAK8AAAAzAAAAAAAAAA==",
+              "ViewState": "AgIAAJsAAAAAAAAAAIBJwK8AAAAzAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-10T01:51:28.626Z"
+              "WhenOpened": "2026-12-10T01:51:28.626Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 33,
+              "DocumentIndex": 65,
               "Title": "_ValidationScriptsPartial.cshtml",
               "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
               "RelativeDocumentMoniker": "Hotel\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
@@ -882,69 +1422,36 @@
               "RelativeToolTip": "Hotel\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-23T02:17:55.444Z"
+              "WhenOpened": "2026-11-23T02:17:55.444Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 29,
-              "Title": "Editar.cshtml",
-              "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Habitacion\\Editar.cshtml",
-              "RelativeDocumentMoniker": "Hotel\\Views\\Habitacion\\Editar.cshtml",
-              "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Habitacion\\Editar.cshtml",
-              "RelativeToolTip": "Hotel\\Views\\Habitacion\\Editar.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA4AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-10-23T00:56:30.242Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 30,
+              "DocumentIndex": 64,
               "Title": "ReservaService.cs",
               "DocumentMoniker": "D:\\Users\\Camila\\Downloads\\Hotel\\Hotel\\Hotel\\Services\\ReservaService.cs",
               "ToolTip": "D:\\Users\\Camila\\Downloads\\Hotel\\Hotel\\Hotel\\Services\\ReservaService.cs",
               "ViewState": "AgIAADMAAAAAAAAAAAAUwDwAAAAHAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-05T01:57:32.038Z"
+              "WhenOpened": "2026-11-05T01:57:32.038Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 34,
+              "DocumentIndex": 66,
               "Title": "_TablaReservas.cshtml",
               "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Shared\\_TablaReservas.cshtml",
               "RelativeDocumentMoniker": "Hotel\\Views\\Shared\\_TablaReservas.cshtml",
               "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Shared\\_TablaReservas.cshtml",
               "RelativeToolTip": "Hotel\\Views\\Shared\\_TablaReservas.cshtml",
-              "ViewState": "AgIAADQAAAAAAAAAAIBJwAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAADEAAAAAAAAAAIBZwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-23T02:17:52.216Z"
+              "WhenOpened": "2026-11-23T02:17:52.216Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 31,
-              "Title": "ExportacionService.cs",
-              "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Services\\ExportacionService.cs",
-              "RelativeDocumentMoniker": "Hotel\\Services\\ExportacionService.cs",
-              "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Services\\ExportacionService.cs",
-              "RelativeToolTip": "Hotel\\Services\\ExportacionService.cs",
-              "ViewState": "AgIAAAcAAAAAAAAAAAAswAsAAAAvAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-10T00:45:32.56Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 32,
-              "Title": "Dashboard.cshtml",
-              "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Reporte\\Dashboard.cshtml",
-              "RelativeDocumentMoniker": "Hotel\\Views\\Reporte\\Dashboard.cshtml",
-              "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Reporte\\Dashboard.cshtml",
-              "RelativeToolTip": "Hotel\\Views\\Reporte\\Dashboard.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-10T00:45:18.752Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 35,
+              "DocumentIndex": 67,
               "Title": "_Mensajes.cshtml",
               "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Shared\\_Mensajes.cshtml",
               "RelativeDocumentMoniker": "Hotel\\Views\\Shared\\_Mensajes.cshtml",
@@ -952,11 +1459,12 @@
               "RelativeToolTip": "Hotel\\Views\\Shared\\_Mensajes.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-23T02:17:46.526Z"
+              "WhenOpened": "2026-11-23T02:17:46.526Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 36,
+              "DocumentIndex": 68,
               "Title": "_LoginPartial.cshtml",
               "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Shared\\_LoginPartial.cshtml",
               "RelativeDocumentMoniker": "Hotel\\Views\\Shared\\_LoginPartial.cshtml",
@@ -964,35 +1472,38 @@
               "RelativeToolTip": "Hotel\\Views\\Shared\\_LoginPartial.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-23T02:17:39.328Z"
+              "WhenOpened": "2026-11-23T02:17:39.328Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 37,
+              "DocumentIndex": 69,
               "Title": "_Layout.cshtml",
               "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Shared\\_Layout.cshtml",
               "RelativeDocumentMoniker": "Hotel\\Views\\Shared\\_Layout.cshtml",
               "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Shared\\_Layout.cshtml",
               "RelativeToolTip": "Hotel\\Views\\Shared\\_Layout.cshtml",
-              "ViewState": "AgIAADsAAAAAAAAAAIBJwAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAADgAAAAAAAAAAIBZwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-23T02:17:36.376Z"
+              "WhenOpened": "2026-11-23T02:17:36.376Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 38,
+              "DocumentIndex": 70,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Pago\\Index.cshtml",
               "RelativeDocumentMoniker": "Hotel\\Views\\Pago\\Index.cshtml",
               "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Pago\\Index.cshtml",
               "RelativeToolTip": "Hotel\\Views\\Pago\\Index.cshtml",
-              "ViewState": "AgIAAEcAAAAAAAAAAIBJwAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAEQAAAAAAAAAAIBZwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-23T02:16:07.91Z"
+              "WhenOpened": "2026-11-23T02:16:07.91Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 39,
+              "DocumentIndex": 71,
               "Title": "Buscar.cshtml",
               "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Pago\\Buscar.cshtml",
               "RelativeDocumentMoniker": "Hotel\\Views\\Pago\\Buscar.cshtml",
@@ -1000,23 +1511,12 @@
               "RelativeToolTip": "Hotel\\Views\\Pago\\Buscar.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-23T02:16:06.321Z"
+              "WhenOpened": "2026-11-23T02:16:06.321Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 40,
-              "Title": "Anular.cshtml",
-              "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Pago\\Anular.cshtml",
-              "RelativeDocumentMoniker": "Hotel\\Views\\Pago\\Anular.cshtml",
-              "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Pago\\Anular.cshtml",
-              "RelativeToolTip": "Hotel\\Views\\Pago\\Anular.cshtml",
-              "ViewState": "AgIAABUAAAAAAAAAAIBJwAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-23T02:16:02.807Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 41,
+              "DocumentIndex": 72,
               "Title": "Detalles.cshtml",
               "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Habitacion\\Detalles.cshtml",
               "RelativeDocumentMoniker": "Hotel\\Views\\Habitacion\\Detalles.cshtml",
@@ -1024,71 +1524,12 @@
               "RelativeToolTip": "Hotel\\Views\\Habitacion\\Detalles.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-10-23T00:56:27.698Z"
+              "WhenOpened": "2026-10-23T00:56:27.698Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 42,
-              "Title": "AgregarHabitacion.cshtml",
-              "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Habitacion\\AgregarHabitacion.cshtml",
-              "RelativeDocumentMoniker": "Hotel\\Views\\Habitacion\\AgregarHabitacion.cshtml",
-              "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Habitacion\\AgregarHabitacion.cshtml",
-              "RelativeToolTip": "Hotel\\Views\\Habitacion\\AgregarHabitacion.cshtml",
-              "ViewState": "AgIAAD0AAAAAAAAAAIBJwDoAAAAeAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-10-23T00:55:34.091Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 47,
-              "Title": "Reserva.cs",
-              "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Models\\Reserva.cs",
-              "RelativeDocumentMoniker": "Hotel\\Models\\Reserva.cs",
-              "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Models\\Reserva.cs",
-              "RelativeToolTip": "Hotel\\Models\\Reserva.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-22T02:22:45.367Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 44,
-              "Title": "Pago.cs",
-              "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Models\\Pago.cs",
-              "RelativeDocumentMoniker": "Hotel\\Models\\Pago.cs",
-              "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Models\\Pago.cs",
-              "RelativeToolTip": "Hotel\\Models\\Pago.cs",
-              "ViewState": "AgIAABsAAAAAAAAAAIBWwC4AAAAhAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-23T01:34:58.848Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 45,
-              "Title": "PagoEntidad.cs",
-              "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Data\\Entidades\\PagoEntidad.cs",
-              "RelativeDocumentMoniker": "Hotel\\Data\\Entidades\\PagoEntidad.cs",
-              "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Data\\Entidades\\PagoEntidad.cs",
-              "RelativeToolTip": "Hotel\\Data\\Entidades\\PagoEntidad.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAEBTwBcAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-23T01:36:42.084Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 43,
-              "Title": "ErroresIdentityEnEspanol.cs",
-              "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Services\\ErroresIdentityEnEspanol.cs",
-              "RelativeDocumentMoniker": "Hotel\\Services\\ErroresIdentityEnEspanol.cs",
-              "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Services\\ErroresIdentityEnEspanol.cs",
-              "RelativeToolTip": "Hotel\\Services\\ErroresIdentityEnEspanol.cs",
-              "ViewState": "AgIAABUAAAAAAAAAAABQwBsAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-22T02:23:36.806Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 48,
+              "DocumentIndex": 73,
               "Title": "ReservaService.cs",
               "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Services\\ReservaService.cs",
               "RelativeDocumentMoniker": "Hotel\\Services\\ReservaService.cs",
@@ -1096,33 +1537,23 @@
               "RelativeToolTip": "Hotel\\Services\\ReservaService.cs",
               "ViewState": "AgIAAFgAAAAAAAAAAAAUwG8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-22T02:23:58.075Z"
+              "WhenOpened": "2026-10-22T02:23:58.075Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 46,
-              "Title": "TipoHabitacion.cs",
-              "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Models\\TipoHabitacion.cs",
-              "RelativeDocumentMoniker": "Hotel\\Models\\TipoHabitacion.cs",
-              "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Models\\TipoHabitacion.cs",
-              "RelativeToolTip": "Hotel\\Models\\TipoHabitacion.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAWAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-17T00:35:28.883Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 52,
+              "DocumentIndex": 77,
               "Title": "HabitacionController.cs",
               "DocumentMoniker": "D:\\Users\\Camila\\Downloads\\Hotel\\Hotel\\Hotel\\Controllers\\HabitacionController.cs",
               "ToolTip": "D:\\Users\\Camila\\Downloads\\Hotel\\Hotel\\Hotel\\Controllers\\HabitacionController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAPAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-05T02:10:16.437Z"
+              "WhenOpened": "2026-11-05T02:10:16.437Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 49,
+              "DocumentIndex": 74,
               "Title": "_ViewImports.cshtml",
               "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\_ViewImports.cshtml",
               "RelativeDocumentMoniker": "Hotel\\Views\\_ViewImports.cshtml",
@@ -1130,21 +1561,23 @@
               "RelativeToolTip": "Hotel\\Views\\_ViewImports.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-17T00:50:47.311Z"
+              "WhenOpened": "2026-11-17T00:50:47.311Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 51,
+              "DocumentIndex": 76,
               "Title": "HabitacionService.cs",
               "DocumentMoniker": "D:\\Users\\Camila\\Downloads\\Hotel\\Hotel\\Hotel\\Services\\HabitacionService.cs",
               "ToolTip": "D:\\Users\\Camila\\Downloads\\Hotel\\Hotel\\Hotel\\Services\\HabitacionService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAPAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-05T01:56:46.737Z"
+              "WhenOpened": "2026-11-05T01:56:46.737Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 50,
+              "DocumentIndex": 75,
               "Title": "ErrorViewModel.cs",
               "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Models\\ErrorViewModel.cs",
               "RelativeDocumentMoniker": "Hotel\\Models\\ErrorViewModel.cs",
@@ -1152,23 +1585,12 @@
               "RelativeToolTip": "Hotel\\Models\\ErrorViewModel.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAPAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-22T02:22:28.715Z"
+              "WhenOpened": "2026-10-22T02:22:28.715Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 53,
-              "Title": "HabitacionController.cs",
-              "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Controllers\\HabitacionController.cs",
-              "RelativeDocumentMoniker": "Hotel\\Controllers\\HabitacionController.cs",
-              "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Controllers\\HabitacionController.cs",
-              "RelativeToolTip": "Hotel\\Controllers\\HabitacionController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAALAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-05T02:10:05.507Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 54,
+              "DocumentIndex": 78,
               "Title": "AccountController.cs",
               "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Controllers\\AccountController.cs",
               "RelativeDocumentMoniker": "Hotel\\Controllers\\AccountController.cs",
@@ -1176,11 +1598,12 @@
               "RelativeToolTip": "Hotel\\Controllers\\AccountController.cs",
               "ViewState": "AgIAAAIAAAAAAAAAAAD4vwYAAAAPAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-17T00:48:35.557Z"
+              "WhenOpened": "2026-11-17T00:48:35.557Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 55,
+              "DocumentIndex": 79,
               "Title": "Register.cshtml",
               "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Account\\Register.cshtml",
               "RelativeDocumentMoniker": "Hotel\\Views\\Account\\Register.cshtml",
@@ -1188,11 +1611,12 @@
               "RelativeToolTip": "Hotel\\Views\\Account\\Register.cshtml",
               "ViewState": "AgIAACEAAAAAAAAAAAAkwCYAAAAxAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-17T00:47:26.108Z"
+              "WhenOpened": "2026-11-17T00:47:26.108Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 56,
+              "DocumentIndex": 80,
               "Title": "LoginViewModel.cs",
               "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Models\\LoginViewModel.cs",
               "RelativeDocumentMoniker": "Hotel\\Models\\LoginViewModel.cs",
@@ -1200,23 +1624,12 @@
               "RelativeToolTip": "Hotel\\Models\\LoginViewModel.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAPAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-22T02:22:40.631Z"
+              "WhenOpened": "2026-10-22T02:22:40.631Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 57,
-              "Title": "RegisterViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Models\\RegisterViewModel.cs",
-              "RelativeDocumentMoniker": "Hotel\\Models\\RegisterViewModel.cs",
-              "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Models\\RegisterViewModel.cs",
-              "RelativeToolTip": "Hotel\\Models\\RegisterViewModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAPAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-22T02:22:43.254Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 58,
+              "DocumentIndex": 81,
               "Title": "Login.cshtml",
               "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Account\\Login.cshtml",
               "RelativeDocumentMoniker": "Hotel\\Views\\Account\\Login.cshtml",
@@ -1224,11 +1637,12 @@
               "RelativeToolTip": "Hotel\\Views\\Account\\Login.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-17T00:47:24.811Z"
+              "WhenOpened": "2026-11-17T00:47:24.811Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 59,
+              "DocumentIndex": 82,
               "Title": "AccessDenied.cshtml",
               "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Views\\Account\\AccessDenied.cshtml",
               "RelativeDocumentMoniker": "Hotel\\Views\\Account\\AccessDenied.cshtml",
@@ -1236,11 +1650,12 @@
               "RelativeToolTip": "Hotel\\Views\\Account\\AccessDenied.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-17T00:47:23.336Z"
+              "WhenOpened": "2026-11-17T00:47:23.336Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 60,
+              "DocumentIndex": 83,
               "Title": "ReservaEntidad.cs",
               "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Data\\Entidades\\ReservaEntidad.cs",
               "RelativeDocumentMoniker": "Hotel\\Data\\Entidades\\ReservaEntidad.cs",
@@ -1248,11 +1663,12 @@
               "RelativeToolTip": "Hotel\\Data\\Entidades\\ReservaEntidad.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAqwAgAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-22T02:22:12.541Z"
+              "WhenOpened": "2026-10-22T02:22:12.541Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 61,
+              "DocumentIndex": 84,
               "Title": "HotelContext.cs",
               "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Data\\HotelContext.cs",
               "RelativeDocumentMoniker": "Hotel\\Data\\HotelContext.cs",
@@ -1260,11 +1676,12 @@
               "RelativeToolTip": "Hotel\\Data\\HotelContext.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-22T02:22:18.497Z"
+              "WhenOpened": "2026-10-22T02:22:18.497Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 62,
+              "DocumentIndex": 85,
               "Title": "Habitacion.cs",
               "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Models\\Habitacion.cs",
               "RelativeDocumentMoniker": "Hotel\\Models\\Habitacion.cs",
@@ -1272,35 +1689,12 @@
               "RelativeToolTip": "Hotel\\Models\\Habitacion.cs",
               "ViewState": "AgIAADgAAAAAAAAAAAAxwD0AAAAxAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-22T02:22:29.866Z"
+              "WhenOpened": "2026-10-22T02:22:29.866Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 63,
-              "Title": "Roles.cs",
-              "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Models\\Roles.cs",
-              "RelativeDocumentMoniker": "Hotel\\Models\\Roles.cs",
-              "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Models\\Roles.cs",
-              "RelativeToolTip": "Hotel\\Models\\Roles.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAPAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-22T02:22:50.474Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 64,
-              "Title": "FechaService.cs",
-              "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Services\\FechaService.cs",
-              "RelativeDocumentMoniker": "Hotel\\Services\\FechaService.cs",
-              "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Services\\FechaService.cs",
-              "RelativeToolTip": "Hotel\\Services\\FechaService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-22T02:23:45.841Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 65,
+              "DocumentIndex": 86,
               "Title": "HabitacionEntidad.cs",
               "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Data\\Entidades\\HabitacionEntidad.cs",
               "RelativeDocumentMoniker": "Hotel\\Data\\Entidades\\HabitacionEntidad.cs",
@@ -1308,11 +1702,12 @@
               "RelativeToolTip": "Hotel\\Data\\Entidades\\HabitacionEntidad.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-22T02:21:52.108Z"
+              "WhenOpened": "2026-10-22T02:21:52.108Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 66,
+              "DocumentIndex": 87,
               "Title": "TipoHabitacionEntidad.cs",
               "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Data\\Entidades\\TipoHabitacionEntidad.cs",
               "RelativeDocumentMoniker": "Hotel\\Data\\Entidades\\TipoHabitacionEntidad.cs",
@@ -1320,11 +1715,12 @@
               "RelativeToolTip": "Hotel\\Data\\Entidades\\TipoHabitacionEntidad.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAPAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-17T00:33:14.405Z"
+              "WhenOpened": "2026-11-17T00:33:14.405Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 67,
+              "DocumentIndex": 88,
               "Title": "TipoHabitacionService.cs",
               "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Services\\TipoHabitacionService.cs",
               "RelativeDocumentMoniker": "Hotel\\Services\\TipoHabitacionService.cs",
@@ -1332,67 +1728,8 @@
               "RelativeToolTip": "Hotel\\Services\\TipoHabitacionService.cs",
               "ViewState": "AgIAABoAAAAAAAAAAAAuwDYAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-17T00:35:58.408Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 68,
-              "Title": "Privacy.cshtml",
-              "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Pages\\Privacy.cshtml",
-              "RelativeDocumentMoniker": "Hotel\\Pages\\Privacy.cshtml",
-              "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Pages\\Privacy.cshtml",
-              "RelativeToolTip": "Hotel\\Pages\\Privacy.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-10-22T02:23:34.543Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 69,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Pages\\Index.cshtml",
-              "RelativeDocumentMoniker": "Hotel\\Pages\\Index.cshtml",
-              "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Pages\\Index.cshtml",
-              "RelativeToolTip": "Hotel\\Pages\\Index.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-10-22T02:23:31.416Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 70,
-              "Title": "_ValidationScriptsPartial.cshtml",
-              "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Pages\\Shared\\_ValidationScriptsPartial.cshtml",
-              "RelativeDocumentMoniker": "Hotel\\Pages\\Shared\\_ValidationScriptsPartial.cshtml",
-              "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Pages\\Shared\\_ValidationScriptsPartial.cshtml",
-              "RelativeToolTip": "Hotel\\Pages\\Shared\\_ValidationScriptsPartial.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-10-22T02:23:29.604Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 71,
-              "Title": "_ViewStart.cshtml",
-              "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Pages\\_ViewStart.cshtml",
-              "RelativeDocumentMoniker": "Hotel\\Pages\\_ViewStart.cshtml",
-              "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Pages\\_ViewStart.cshtml",
-              "RelativeToolTip": "Hotel\\Pages\\_ViewStart.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-10-22T02:23:27.201Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 72,
-              "Title": "_ViewImports.cshtml",
-              "DocumentMoniker": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Pages\\_ViewImports.cshtml",
-              "RelativeDocumentMoniker": "Hotel\\Pages\\_ViewImports.cshtml",
-              "ToolTip": "C:\\Users\\Camila\\source\\repos\\Hotel\\Hotel\\Pages\\_ViewImports.cshtml",
-              "RelativeToolTip": "Hotel\\Pages\\_ViewImports.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-10-22T02:23:25.881Z"
+              "WhenOpened": "2026-11-17T00:35:58.408Z",
+              "EditorCaption": ""
             }
           ]
         },
@@ -1434,7 +1771,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 45,
               "Title": "Hotel.csproj",
               "DocumentMoniker": "C:\\Users\\Camila\\Source\\Repos\\Hotel\\Hotel\\Hotel.csproj",
               "RelativeDocumentMoniker": "Hotel\\Hotel.csproj",

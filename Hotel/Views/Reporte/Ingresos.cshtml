@@ -62,7 +62,7 @@
             <div class="card ht-card ht-stat shadow-sm h-100">
                 <div class="card-body">
                     <h6 class="text-muted">Total de ingresos</h6>
-                    <h3 class="mb-0 text-success">@Model.TotalIngresos.ToString("C")</h3>
+                    <h3 class="mb-0 text-success">@Model.TotalIngresos.Colones()</h3>
                 </div>
             </div>
         </div>
@@ -124,7 +124,7 @@
                         <tfoot>
                             <tr class="table-light">
                                 <th colspan="5" class="text-end">Total recibido:</th>
-                                <th colspan="2">@Model.TotalIngresos.ToString("C")</th>
+                                <th colspan="2">@Model.TotalIngresos.Colones()</th>
                             </tr>
                         </tfoot>
                     </table>

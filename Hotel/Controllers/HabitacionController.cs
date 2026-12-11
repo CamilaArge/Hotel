@@ -46,7 +46,7 @@ namespace Hotel.Controllers
         [Authorize(Roles = Roles.Administrador)]
         public IActionResult AgregarHabitacion(Habitacion habitacion)
         {
-            // HABITACION-CP-006: código duplicado
+ 
             if (!string.IsNullOrWhiteSpace(habitacion.Codigo) && _habitacionService.ExisteCodigo(habitacion.Codigo))
             {
                 ModelState.AddModelError(nameof(Habitacion.Codigo), "Ya existe una habitación con ese código.");

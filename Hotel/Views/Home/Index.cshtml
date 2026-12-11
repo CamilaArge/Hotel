@@ -7,9 +7,13 @@
     bool esAdministrador = User.IsInRole(Roles.Administrador);
 }
 
-<div class="text-center mb-4">
-    <h1 class="display-6">Bienvenido a Hotel los Patitos</h1>
 
+<div class="text-center mb-5 ht-bienvenida">
+        <span class="ht-bienvenida-sub">Sistema de gestión hotelera</span>
+        <h1 class="ht-bienvenida-titulo">
+            Bienvenido a <span class="ht-bienvenida-nombre">Hotel los Patitos</span>
+        </h1>
+        <div class="ht-bienvenida-linea"></div>
     @if (User.Identity?.IsAuthenticated != true)
     {
         <p class="text-muted">Inicie sesión o regístrese para continuar.</p>

@@ -385,7 +385,7 @@ namespace Hotel.Controllers
                 }
             ).ToListAsync();
         }
-
+        
         private async Task<List<PagoPendienteItem>> ConsultarPagosPendientes(DateTime? desde, DateTime? hasta)
         {
             IQueryable<ReservaEntidad> consulta = _contexto.Reservas
